@@ -1,6 +1,7 @@
 # 🏆 Champion's Journey
 
-Developed by Azamat Armanuly and Kuanysh Magauin
+Developed by Azamat Armanuly and Kuanysh Magauin.
+
 A gamified pupil‑tracking and learning‑path app for robotics schools — built mobile‑first as an installable PWA. Coaches manage attendance and payments, pupils follow a Duolingo‑style robotics path, and the whole thing runs from a single HTML file.
 
 **Live demo:** https://championsjourney.netlify.app/
