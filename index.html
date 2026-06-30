@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<meta name="theme-color" content="#6C4DF6">
+<meta name="theme-color" content="#58CC02">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -16,42 +16,105 @@
 <title>Champion's Journey</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --purple:#5A43E6;
-  --purple-d:#4733c4;
-  --purple-l:#7d6bf0;
-  --purple-soft:#EEEBFB;
-  --gold:#E0A52A;
-  --gold-d:#bd8a1c;
-  --bg:#F5F6FA;
+  --purple:#58CC02;
+  --purple-d:#46A302;
+  --purple-l:#89E219;
+  --purple-soft:#E5F8D0;
+  --gold:#FFC800;
+  --gold-d:#E6B400;
+  --bg:#FFFFFF;
   --card:#FFFFFF;
-  --ink:#15172B;
-  --muted:#6B6F86;
-  --line:#EAEBF2;
-  --green:#179E6E;
-  --green-soft:#E2F4EC;
-  --red:#E0494E;
-  --red-soft:#FBE9E9;
-  --blue:#2D7FF9;
-  --shadow:0 16px 40px rgba(21,23,43,.10);
-  --shadow-s:0 6px 20px rgba(21,23,43,.07);
-  --r:20px;
-  --r-s:15px;
+  --ink:#4B4B4B;
+  --muted:#AFAFAF;
+  --line:#E5E5E5;
+  --green:#58CC02;
+  --green-soft:#E5F8D0;
+  --red:#FF4B4B;
+  --red-soft:#FFE5E5;
+  --blue:#1CB0F6;
+  --blue-d:#1899D6;
+  --shadow:none;
+  --shadow-s:none;
+  --r:16px;
+  --r-s:12px;
+  --btn-b:4px;
 }
+html[data-theme="dark"]{
+  --purple-soft:#1A3310;
+  --bg:#131F24;
+  --card:#1A2C33;
+  --ink:#E5F0F5;
+  --muted:#7A9199;
+  --line:#2A3C44;
+  --green-soft:#143328;
+  --red-soft:#3A1E22;
+  color-scheme:dark;
+}
+html[data-theme="dark"] body{background:#0D1619}
+html[data-theme="dark"] #app{border-color:var(--line)}
+html[data-theme="dark"] .topbar,
+html[data-theme="dark"] .lland-top{background:var(--card)}
+html[data-theme="dark"] .landing,
+html[data-theme="dark"] .login{background:var(--bg)}
+html[data-theme="dark"] .lland-hero{background:var(--bg)}
+html[data-theme="dark"] .lland-get,
+html[data-theme="dark"] .lland-req{background:var(--card)}
+html[data-theme="dark"] .pill,
+html[data-theme="dark"] .icon-btn{background:var(--card)}
+html[data-theme="dark"] .hero,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .soft,
+html[data-theme="dark"] .post,
+html[data-theme="dark"] .mrow,
+html[data-theme="dark"] .ach,
+html[data-theme="dark"] .plan,
+html[data-theme="dark"] .stat,
+html[data-theme="dark"] .cal,
+html[data-theme="dark"] .track-tab,
+html[data-theme="dark"] .node .lcard,
+html[data-theme="dark"] .lland-price,
+html[data-theme="dark"] .lland-table-wrap,
+html[data-theme="dark"] .bnav,
+html[data-theme="dark"] .coachbar,
+html[data-theme="dark"] .sheet{background:var(--card)}
+html[data-theme="dark"] .lland-table th,
+html[data-theme="dark"] .seg,
+html[data-theme="dark"] .ptabs{background:var(--line)}
+html[data-theme="dark"] .seg button.on,
+html[data-theme="dark"] .ptabs button.on{background:var(--card)}
+html[data-theme="dark"] .field input,
+html[data-theme="dark"] .field textarea,
+html[data-theme="dark"] .field select,
+html[data-theme="dark"] .composer input,
+html[data-theme="dark"] .cbox input,
+html[data-theme="dark"] .chip,
+html[data-theme="dark"] .login input,
+html[data-theme="dark"] .login .role,
+html[data-theme="dark"] .login .survey{background:var(--bg)}
+html[data-theme="dark"] .login .lang-sel button{background:var(--card)}
+html[data-theme="dark"] .rnode.lk{background:#2A3C44;box-shadow:0 4px 0 #1A2C33;color:#5c6f78}
+html[data-theme="dark"] .screen-home{background:linear-gradient(180deg,#1A3310 0%,rgba(19,31,36,0) 28%)}
+html[data-theme="dark"] .screen-journey{background:linear-gradient(180deg,#1A3310 0%,rgba(19,31,36,0) 26%)}
+html[data-theme="dark"] .screen-profile{background:linear-gradient(180deg,#1A3310 0%,rgba(19,31,36,0) 44%)}
+html[data-theme="dark"] .screen-assess{background:linear-gradient(180deg,#122A33 0%,rgba(19,31,36,0) 44%)}
+html[data-theme="dark"] .screen-crm{background:linear-gradient(180deg,#2A2410 0%,rgba(19,31,36,0) 30%)}
+.lland-top-end{display:flex;align-items:center;gap:8px;margin-left:auto}
+.login-actions{position:absolute;top:calc(env(safe-area-inset-top) + 14px);right:16px;z-index:10;display:flex;gap:8px}
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{height:100%}
 body{
-  font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
-  background:#dcdce4;color:var(--ink);
+  font-family:'Nunito',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  background:#F7F7F7;color:var(--ink);
   display:flex;justify-content:center;
   overscroll-behavior:none;
 }
 #app{
   width:100%;max-width:480px;min-height:100vh;min-height:100dvh;background:var(--bg);
   position:relative;overflow-x:hidden;display:flex;flex-direction:column;
-  box-shadow:0 0 60px rgba(0,0,0,.12);
+  box-shadow:none;border-left:1px solid var(--line);border-right:1px solid var(--line);
 }
 button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
 input,textarea,select{font-family:inherit;font-size:15px;color:var(--ink)}
@@ -67,22 +130,22 @@ a{color:var(--purple);text-decoration:none}
 /* ---------- TOP BAR ---------- */
 .topbar{
   position:sticky;top:0;z-index:50;
-  background:rgba(245,246,250,.82);backdrop-filter:saturate(180%) blur(14px);
-  color:var(--ink);padding:calc(env(safe-area-inset-top) + 14px) 18px 12px;
-  display:flex;align-items:center;gap:12px;
-  border-bottom:1px solid var(--line);
+  background:var(--card);
+  color:var(--ink);padding:calc(env(safe-area-inset-top) + 12px) 16px 10px;
+  display:flex;align-items:center;gap:10px;
+  border-bottom:2px solid var(--line);
 }
 .topbar .brand{display:flex;align-items:center;gap:10px;flex:1;min-width:0}
 .topbar .brand .name{font-weight:800;font-size:18px;letter-spacing:-.3px}
 .topbar .brand .sub{font-size:11px;color:var(--muted);font-weight:700}
 .pill{
-  display:flex;align-items:center;gap:6px;background:#fff;
-  padding:7px 13px;border-radius:30px;font-weight:800;font-size:14px;
-  border:1px solid var(--line);box-shadow:var(--shadow-s);
+  display:flex;align-items:center;gap:6px;background:var(--bg);
+  padding:6px 12px;border-radius:30px;font-weight:800;font-size:14px;
+  border:2px solid var(--line);border-bottom:3px solid #D5D5D5;
 }
 .pill svg{width:16px;height:16px;color:var(--gold)}
-.icon-btn{width:40px;height:40px;border-radius:50%;background:#fff;
-  display:grid;place-items:center;flex:none;border:1px solid var(--line);box-shadow:var(--shadow-s)}
+.icon-btn{width:40px;height:40px;border-radius:14px;background:var(--bg);
+  display:grid;place-items:center;flex:none;border:2px solid var(--line);border-bottom:3px solid #D5D5D5}
 .icon-btn svg{width:20px;height:20px}
 
 /* ---------- SCREEN AREA ---------- */
@@ -94,34 +157,36 @@ a{color:var(--purple);text-decoration:none}
 .section-title h2{font-size:20px;font-weight:800}
 .section-title .link{font-size:14px;font-weight:700;color:var(--muted);display:flex;align-items:center;gap:2px}
 
-.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow-s);padding:18px;border:1px solid var(--line)}
+.card{background:var(--card);border-radius:var(--r);padding:18px;border:2px solid var(--line)}
 .card+.card{margin-top:14px}
 
 /* ---------- HERO BANNER ---------- */
 .hero{
-  background:linear-gradient(135deg,#fff 0%,#f7f5ff 100%);
-  border-radius:var(--r);padding:20px;box-shadow:var(--shadow);
+  background:var(--card);
+  border-radius:var(--r);padding:20px;border:2px solid var(--line);
   text-align:center;position:relative;overflow:hidden;
 }
 .hero h3{font-size:21px;font-weight:800;margin-bottom:6px}
-.hero p{color:var(--muted);font-size:14px;font-weight:600;margin-bottom:16px;line-height:1.4}
+.hero p{color:var(--muted);font-size:14px;font-weight:700;margin-bottom:16px;line-height:1.4}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  background:var(--purple);color:#fff;font-weight:800;font-size:16px;
-  padding:15px 22px;border-radius:16px;width:100%;
-  box-shadow:0 8px 18px rgba(108,77,246,.32);transition:transform .1s;
+  background:var(--purple);color:#fff;font-weight:800;font-size:15px;
+  padding:14px 22px;border-radius:16px;width:100%;
+  border:2px solid var(--purple);border-bottom:var(--btn-b) solid var(--purple-d);
+  box-shadow:none;transition:transform .08s,border-bottom-width .08s;
+  text-transform:uppercase;letter-spacing:.04em;
 }
-.btn:active{transform:scale(.97)}
-.btn.gold{background:var(--gold);box-shadow:0 8px 18px rgba(245,183,49,.34);color:#3a2a00}
-.btn.ghost{background:var(--purple-soft);color:var(--purple);box-shadow:none}
-.btn.sm{padding:11px 16px;font-size:14px;width:auto;border-radius:13px}
-.btn.outline{background:transparent;border:2px solid var(--line);color:var(--ink);box-shadow:none}
+.btn:active{border-bottom-width:2px;transform:translateY(2px)}
+.btn.gold{background:var(--gold);border-color:var(--gold);border-bottom-color:var(--gold-d);color:#7a5a00}
+.btn.ghost{background:var(--purple-soft);color:var(--purple-d);border-color:var(--purple-soft);border-bottom-color:#c8e8a8;box-shadow:none;text-transform:none;letter-spacing:0}
+.btn.sm{padding:10px 16px;font-size:13px;width:auto;border-radius:13px}
+.btn.outline{background:#fff;border:2px solid var(--line);border-bottom:var(--btn-b) solid #D5D5D5;color:var(--blue);text-transform:uppercase;letter-spacing:.03em}
 
 /* ---------- QUICK GRID ---------- */
 .qgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:6px}
 .qitem{display:flex;flex-direction:column;align-items:center;gap:7px}
 .qitem .ic{width:60px;height:60px;border-radius:18px;display:grid;place-items:center;
-  box-shadow:0 10px 20px rgba(21,23,43,.16);position:relative;overflow:hidden}
+  border:2px solid var(--line);border-bottom:3px solid #D5D5D5;position:relative;overflow:hidden}
 .qitem .ic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.25),rgba(255,255,255,0) 55%)}
 .qitem .ic svg{width:28px;height:28px;position:relative;z-index:1}
 .qitem span{font-size:12px;font-weight:700;letter-spacing:-.1px}
@@ -129,10 +194,10 @@ a{color:var(--purple);text-decoration:none}
 /* ---------- FRIENDS / GENERIC SOFT CARD ---------- */
 .mono{border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;flex:none;overflow:hidden}
 .mono svg{width:55%;height:55%;color:#fff;opacity:.95}
-.soft{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 18px;text-align:center;box-shadow:var(--shadow-s)}
+.soft{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:22px 18px;text-align:center}
 .avatars{display:flex;justify-content:center;margin-bottom:14px}
 .avatars .av{width:54px;height:54px;border-radius:50%;border:3px solid #fff;
-  margin-left:-14px;display:grid;place-items:center;font-size:26px;box-shadow:var(--shadow-s)}
+  margin-left:-14px;display:grid;place-items:center;font-size:26px;border:2px solid var(--line)}
 .avatars .av:first-child{margin-left:0}
 .soft h4{font-size:18px;font-weight:800;margin-bottom:6px}
 .soft p{color:var(--muted);font-size:13px;font-weight:600;margin-bottom:16px;line-height:1.4}
@@ -158,8 +223,8 @@ a{color:var(--purple);text-decoration:none}
 /* ---------- JOURNEY MAP ---------- */
 .track-tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px}
 .track-tab{flex:none;padding:10px 16px;border-radius:30px;background:#fff;
-  font-weight:800;font-size:14px;color:var(--muted);box-shadow:var(--shadow-s)}
-.track-tab.on{background:var(--purple);color:#fff;box-shadow:0 6px 14px rgba(108,77,246,.3)}
+  font-weight:800;font-size:14px;color:var(--muted);border:2px solid var(--line);border-bottom:3px solid #D5D5D5}
+.track-tab.on{background:var(--purple);color:#fff;border-color:var(--purple);border-bottom-color:var(--purple-d)}
 .track-tab.lk{opacity:.85}
 .lockcard{text-align:center;padding:34px 22px}
 .lockcard .lockico{font-size:38px;margin-bottom:6px}
@@ -173,7 +238,7 @@ a{color:var(--purple);text-decoration:none}
 .node.done .dot{background:var(--green);color:#fff}
 .node.cur .dot{background:var(--gold);color:#3a2a00;box-shadow:0 0 0 6px rgba(245,183,49,.25)}
 .node.lock .dot{background:#e2e2ec;color:#a6a6b8}
-.node .lcard{flex:1;background:#fff;border-radius:16px;padding:13px 15px;box-shadow:var(--shadow-s)}
+.node .lcard{flex:1;background:#fff;border-radius:16px;padding:13px 15px;border:2px solid var(--line)}
 .node .lcard .t{font-weight:800;font-size:15px}
 .node .lcard .s{font-size:12px;color:var(--muted);font-weight:600;margin-top:2px;display:flex;align-items:center;gap:6px}
 .node:not(:last-child)::before{content:'';position:absolute;left:24px;top:50px;width:2px;
@@ -184,8 +249,8 @@ a{color:var(--purple);text-decoration:none}
 .chapter-head .ico svg{width:18px;height:18px}
 /* ---------- DUOLINGO ROADMAP ---------- */
 .unit-banner{display:flex;align-items:center;justify-content:space-between;color:#fff;
-  border-radius:18px;padding:14px 18px;margin:24px 2px 6px;box-shadow:0 8px 20px rgba(108,77,246,.25)}
-.unit-banner.lk{background:#e7e7ef !important;color:#9a9aab;box-shadow:none}
+  border-radius:18px;padding:14px 18px;margin:24px 2px 6px;border:2px solid var(--purple-d);border-bottom:4px solid var(--purple-d)}
+.unit-banner.lk{background:#E5E5E5 !important;color:#AFAFAF;border-color:#D5D5D5;border-bottom-color:#C4C4C4}
 .unit-banner .lbl{font-size:11px;font-weight:800;letter-spacing:1.5px;opacity:.92}
 .unit-banner .ttl{font-weight:800;font-size:17px;margin-top:2px}
 .unit-banner .ub-right{font-weight:800;font-size:14px;background:rgba(255,255,255,.2);padding:6px 12px;border-radius:20px}
@@ -195,18 +260,18 @@ a{color:var(--purple);text-decoration:none}
 .rwrap{display:flex;flex-direction:column;align-items:center;position:relative;margin-bottom:42px}
 .rnode{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;font-size:26px;font-weight:800;
   border:none;flex:none;color:#fff;position:relative;cursor:pointer}
-.rnode.done{background:var(--gold);box-shadow:0 6px 0 var(--gold-d);color:#5a3d00}
-.rnode.cur{background:var(--purple);box-shadow:0 6px 0 var(--purple-d);color:#fff;animation:bob 1.5s ease-in-out infinite}
-.rnode.lk{background:#dcdce6;box-shadow:0 6px 0 #c3c3d2;color:#fff;font-size:22px;cursor:default}
-.rnode.cert.done{background:linear-gradient(135deg,#FFD86B,#F5B731);box-shadow:0 6px 0 var(--gold-d)}
+.rnode.done{background:var(--gold);box-shadow:0 4px 0 var(--gold-d);color:#7a5a00}
+.rnode.cur{background:var(--purple);box-shadow:0 4px 0 var(--purple-d);color:#fff;animation:bob 1.5s ease-in-out infinite}
+.rnode.lk{background:#E5E5E5;box-shadow:0 4px 0 #D5D5D5;color:#AFAFAF;font-size:22px;cursor:default}
+.rnode.cert.done{background:linear-gradient(135deg,#FFD86B,#FFC800);box-shadow:0 4px 0 var(--gold-d)}
 .rnode svg{width:30px;height:30px}
-.rnode.done svg{color:#5a3d00}
+.rnode.done svg{color:#7a5a00}
 .rnode.done:active,.rnode.cur:active{transform:translateY(4px)}
 .rtitle{font-size:12px;font-weight:700;text-align:center;margin-top:8px;max-width:130px;color:var(--ink);line-height:1.25}
 .rtitle.lk{color:#b3b3c0}
 .rtitle.cur{color:var(--purple)}
 .startbub{position:absolute;top:-30px;background:#fff;color:var(--purple);font-weight:800;font-size:11px;
-  padding:5px 13px;border-radius:14px;box-shadow:var(--shadow-s);letter-spacing:1px;z-index:3}
+  padding:5px 13px;border-radius:14px;border:2px solid var(--line);letter-spacing:1px;z-index:3}
 .startbub::after{content:'';position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);
   border:6px solid transparent;border-top-color:#fff;border-bottom:0}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
@@ -215,13 +280,13 @@ a{color:var(--purple);text-decoration:none}
 .cert-frame{border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
 .cert-frame svg{width:100%;height:auto;display:block}
 .progress-cap{height:9px;background:var(--line);border-radius:10px;overflow:hidden;margin-top:8px}
-.progress-cap > i{display:block;height:100%;background:linear-gradient(90deg,var(--purple),var(--purple-l));border-radius:10px;transition:width .4s}
+.progress-cap > i{display:block;height:100%;background:var(--purple);border-radius:10px;transition:width .4s}
 
 /* ---------- NEWS FEED ---------- */
 .composer{display:flex;gap:10px;align-items:center}
 .composer .av{width:42px;height:42px;border-radius:50%;background:var(--purple-soft);display:grid;place-items:center;font-size:20px;flex:none}
 .composer input{flex:1;background:var(--bg);border:none;border-radius:30px;padding:12px 16px;outline:none}
-.post{background:#fff;border-radius:var(--r);box-shadow:var(--shadow-s);overflow:hidden;margin-top:14px}
+.post{background:#fff;border-radius:var(--r);border:2px solid var(--line);overflow:hidden;margin-top:14px}
 .post .ph{display:flex;align-items:center;gap:10px;padding:14px 16px}
 .post .ph .av{width:42px;height:42px;border-radius:50%;background:var(--purple);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
 .post .ph .meta{flex:1}
@@ -240,10 +305,10 @@ a{color:var(--purple);text-decoration:none}
 .cbox input{flex:1;background:var(--bg);border:none;border-radius:20px;padding:9px 14px;outline:none;font-size:14px}
 
 /* ---------- CALENDAR ---------- */
-.seg{display:flex;background:#e9e9f1;border-radius:14px;padding:4px;margin-bottom:14px}
+.seg{display:flex;background:#E5E5E5;border-radius:14px;padding:4px;margin-bottom:14px}
 .seg button{flex:1;padding:10px;border-radius:10px;font-weight:800;font-size:14px;color:var(--muted)}
-.seg button.on{background:#fff;color:var(--ink);box-shadow:var(--shadow-s)}
-.cal{background:#fff;border-radius:var(--r);box-shadow:var(--shadow-s);padding:16px}
+.seg button.on{background:#fff;color:var(--ink);border:2px solid var(--line);border-bottom:3px solid #D5D5D5}
+.cal{background:#fff;border-radius:var(--r);border:2px solid var(--line);padding:16px}
 .cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;font-weight:800}
 .cal-head button{width:34px;height:34px;border-radius:10px;background:var(--bg);display:grid;place-items:center}
 .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
@@ -256,20 +321,20 @@ a{color:var(--purple);text-decoration:none}
 .cal-grid .day .ev i{width:5px;height:5px;border-radius:50%}
 
 /* ---------- CRM ---------- */
-.crm-hero{background:linear-gradient(135deg,var(--purple-l),var(--purple-d));color:#fff;border:none;box-shadow:0 14px 30px rgba(90,67,230,.32)}
+.crm-hero{background:var(--purple);color:#fff;border:none;border-bottom:4px solid var(--purple-d)}
 .crm-hero .lbl{font-size:13px;font-weight:700;opacity:.9}
 .crm-hero .big{font-size:34px;font-weight:800;letter-spacing:-.5px;margin-top:2px}
 .crm-hero .sub{font-size:13px;font-weight:600;opacity:.92}
 .badge.paid{display:inline-flex;align-items:center;gap:4px}
 .badge.paid svg{width:13px;height:13px}
 .stat-row{display:flex;gap:10px;margin-bottom:14px}
-.stat{flex:1;background:#fff;border-radius:var(--r-s);padding:14px;box-shadow:var(--shadow-s)}
+.stat{flex:1;background:#fff;border-radius:var(--r-s);padding:14px;border:2px solid var(--line)}
 .stat .v{font-size:22px;font-weight:800}
 .stat .l{font-size:12px;color:var(--muted);font-weight:700;margin-top:2px}
 .stat.g .v{color:var(--green)} .stat.r .v{color:var(--red)} .stat.p .v{color:var(--purple)}
 .prow{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
 .prow:last-child{border-bottom:none}
-.prow .av{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--purple-l),var(--purple));color:#fff;
+.prow .av{width:44px;height:44px;border-radius:14px;background:var(--purple);color:#fff;
   display:grid;place-items:center;font-weight:800;flex:none;font-size:16px}
 .prow .info{flex:1;min-width:0}
 .prow .info .n{font-weight:800;font-size:15px}
@@ -282,7 +347,7 @@ a{color:var(--purple);text-decoration:none}
 .section-title .link svg{width:15px;height:15px;flex:none}
 
 /* ---------- MATERIALS ---------- */
-.mrow{display:flex;align-items:center;gap:12px;padding:14px;background:#fff;border-radius:var(--r-s);box-shadow:var(--shadow-s);margin-bottom:10px}
+.mrow{display:flex;align-items:center;gap:12px;padding:14px;background:#fff;border-radius:var(--r-s);border:2px solid var(--line);margin-bottom:10px}
 .mrow .ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;flex:none;color:#fff}
 .mrow .ic svg{width:24px;height:24px}
 .mrow .info{flex:1;min-width:0}
@@ -291,7 +356,7 @@ a{color:var(--purple);text-decoration:none}
 
 /* ---------- ACHIEVEMENTS ---------- */
 .agrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.ach{background:#fff;border-radius:18px;padding:16px 10px;text-align:center;box-shadow:var(--shadow-s)}
+.ach{background:#fff;border-radius:18px;padding:16px 10px;text-align:center;border:2px solid var(--line)}
 .ach .em{font-size:34px;margin-bottom:8px;filter:grayscale(1);opacity:.4}
 .ach.on .em{filter:none;opacity:1}
 .ach .t{font-size:12px;font-weight:800;line-height:1.2}
@@ -299,8 +364,8 @@ a{color:var(--purple);text-decoration:none}
 .ach.locked{opacity:.7}
 
 /* ---------- SUBSCRIPTIONS ---------- */
-.plan{background:#fff;border-radius:var(--r);box-shadow:var(--shadow-s);padding:20px;margin-bottom:14px;position:relative;border:2px solid transparent}
-.plan.feat{border-color:var(--purple);box-shadow:0 12px 30px rgba(108,77,246,.18)}
+.plan{background:#fff;border-radius:var(--r);border:2px solid var(--line);padding:20px;margin-bottom:14px;position:relative}
+.plan.feat{border-color:var(--purple);border-bottom:4px solid var(--purple-d)}
 .plan .ribbon{position:absolute;top:-11px;right:18px;background:var(--gold);color:#3a2a00;font-weight:800;font-size:11px;padding:5px 12px;border-radius:20px}
 .plan h3{font-size:20px;font-weight:800}
 .plan .price{font-size:30px;font-weight:800;margin:6px 0;color:var(--purple)}
@@ -312,24 +377,24 @@ a{color:var(--purple);text-decoration:none}
 
 /* ---------- COACH AI BAR ---------- */
 .coachbar{position:fixed;left:50%;transform:translateX(-50%);bottom:74px;width:calc(100% - 24px);max-width:456px;
-  background:#fff;border-radius:30px;box-shadow:0 8px 26px rgba(24,20,60,.16);display:flex;align-items:center;gap:10px;padding:8px 8px 8px 8px;z-index:40}
-.coachbar .av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--purple-l),var(--purple-d));display:grid;place-items:center;flex:none}
+  background:#fff;border-radius:30px;border:2px solid var(--line);border-bottom:3px solid #D5D5D5;display:flex;align-items:center;gap:10px;padding:8px;z-index:40}
+.coachbar .av{width:40px;height:40px;border-radius:50%;background:var(--purple);display:grid;place-items:center;flex:none}
 .coachbar .av svg{width:23px;height:23px;color:#fff}
 .coachbar input{flex:1;border:none;outline:none;background:transparent;font-size:15px}
-.coachbar .send{width:38px;height:38px;border-radius:50%;background:var(--purple);display:grid;place-items:center;flex:none}
+.coachbar .send{width:38px;height:38px;border-radius:50%;background:var(--purple);border-bottom:3px solid var(--purple-d);display:grid;place-items:center;flex:none}
 .coachbar .send svg{width:20px;height:20px;color:#fff}
 
 /* ---------- BOTTOM NAV ---------- */
 .bnav{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:480px;
   background:#fff;display:flex;justify-content:space-around;align-items:center;
   padding:10px 6px calc(env(safe-area-inset-bottom) + 10px);
-  box-shadow:0 -6px 24px rgba(24,20,60,.08);z-index:60;border-radius:24px 24px 0 0}
-.bnav button{display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--muted);font-size:10px;font-weight:700;flex:1}
+  border-top:2px solid var(--line);z-index:60}
+.bnav button{display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--muted);font-size:10px;font-weight:800;flex:1;text-transform:uppercase;letter-spacing:.02em}
 .bnav button svg{width:25px;height:25px}
 .bnav button.on{color:var(--purple)}
 .bnav button.center{margin-top:-18px}
-.bnav button.center .c{width:54px;height:54px;border-radius:18px;background:linear-gradient(135deg,var(--purple-l),var(--purple-d));
-  display:grid;place-items:center;box-shadow:0 10px 20px rgba(90,67,230,.42);margin-bottom:2px}
+.bnav button.center .c{width:54px;height:54px;border-radius:18px;background:var(--purple);
+  border-bottom:4px solid var(--purple-d);display:grid;place-items:center;margin-bottom:2px}
 .bnav button.center .c svg{width:26px;height:26px;color:#fff}
 
 /* ---------- MODAL / SHEET ---------- */
@@ -363,106 +428,118 @@ a{color:var(--purple);text-decoration:none}
 .lland-brand{font-weight:800;font-size:15px;flex:1}
 .lland-lang{display:flex;gap:6px}
 .lland-lang button{padding:6px 10px;border-radius:20px;background:var(--bg);font-weight:800;font-size:12px;color:var(--muted)}
-.lland-lang button.on{background:var(--purple);color:#fff}
-.lland-hero{text-align:center;padding:26px 24px 30px;background:linear-gradient(180deg,#f1ecff,#fff)}
-.lland-hero h1{font-size:33px;font-weight:800;letter-spacing:.5px;margin:14px 0 0;line-height:1.06}
-.lland-sub{font-weight:800;color:var(--purple);font-size:13px;margin-top:10px}
-.lland-hero p{color:var(--muted);font-weight:600;font-size:14.5px;line-height:1.5;margin:14px 2px 20px}
-.lland-cta{background:var(--purple);color:#fff;font-weight:800;font-size:16px;padding:15px 22px;border-radius:16px;width:100%;box-shadow:0 8px 20px rgba(108,77,246,.35)}
-.lland-ghost{margin-top:10px;background:none;color:var(--purple);font-weight:800;font-size:14px;padding:10px;width:100%}
+.lland-lang button.on{background:var(--purple);color:#fff;border-bottom:3px solid var(--purple-d)}
+.lland-hero{text-align:center;padding:26px 24px 30px;background:#fff}
+.lland-hero h1{font-size:33px;font-weight:900;letter-spacing:.5px;margin:14px 0 0;line-height:1.06;color:var(--ink)}
+.lland-sub{font-weight:800;color:var(--purple);font-size:12px;margin-top:10px;line-height:1.45;letter-spacing:.02em}
+.lland-hero p{color:var(--muted);font-weight:700;font-size:14.5px;line-height:1.5;margin:14px 2px 20px}
+.lland-cta{background:var(--purple);color:#fff;font-weight:800;font-size:15px;padding:15px 22px;border-radius:16px;width:100%;
+  border:2px solid var(--purple);border-bottom:var(--btn-b) solid var(--purple-d);text-transform:uppercase;letter-spacing:.04em}
+.lland-cta:active{border-bottom-width:2px;transform:translateY(2px)}
+.lland-ghost{margin-top:10px;background:var(--purple-soft);color:var(--purple-d);font-weight:800;font-size:14px;padding:12px;width:100%;border-radius:16px;border:2px solid var(--purple-soft);border-bottom:3px solid #c8e8a8}
 .lland-sec{padding:6px 22px 20px}
 .lland-sec h2{font-size:20px;font-weight:800;margin:20px 0 12px}
-.lland-unit{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
-.lland-unit .ln{width:34px;height:34px;border-radius:10px;background:var(--purple-soft);color:var(--purple);font-weight:800;display:grid;place-items:center;flex:none}
-.lland-unit .lt .t{font-weight:800;font-size:15px}
-.lland-unit .lt .s{color:var(--muted);font-weight:700;font-size:12.5px;margin-top:2px}
-.lland-more{margin-top:12px;color:var(--muted);font-weight:700;font-size:13px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.lland-table-wrap{overflow-x:auto;border:2px solid var(--line);border-bottom:3px solid #D5D5D5;border-radius:14px;background:var(--card)}
+.lland-table{width:100%;border-collapse:collapse;font-size:14px}
+.lland-table th,.lland-table td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}
+.lland-table th{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;background:var(--bg)}
+.lland-table tr:last-child td{border-bottom:none}
+.lland-table td:first-child{width:42px;font-weight:800;color:var(--purple);text-align:center}
+.lland-table td:nth-child(2){font-weight:800;color:var(--ink);line-height:1.3}
+.lland-table td:last-child{width:72px;font-weight:800;color:var(--muted);text-align:center;white-space:nowrap}
 .lland-get{background:var(--bg)}
+.lland-req{background:var(--bg)}
 .lland-feat{display:flex;align-items:center;gap:12px;padding:9px 0;font-weight:700;font-size:14.5px;line-height:1.35}
 .lland-feat .fe{font-size:20px;width:28px;text-align:center;flex:none}
-.lland-price{display:flex;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:10px}
-.lland-price.feat{border-color:var(--purple);box-shadow:0 6px 16px rgba(108,77,246,.12)}
+.lland-price{display:flex;align-items:center;justify-content:space-between;background:#fff;border:2px solid var(--line);border-bottom:3px solid #D5D5D5;border-radius:16px;padding:14px 16px;margin-bottom:10px}
+.lland-price.feat{border-color:var(--purple);border-bottom-color:var(--purple-d)}
 .lland-price .pn{font-weight:800;font-size:15px}
 .lland-price .pp{font-weight:800;color:var(--purple);font-size:16px;margin-top:3px}
 .lland-price .pp small{color:var(--muted);font-weight:700;font-size:11px}
-.lland-price .pbadge{background:var(--gold);color:#3a2a00;font-weight:800;font-size:10px;padding:5px 9px;border-radius:20px;flex:none}
-.lland-final{text-align:center;padding:32px 24px;background:linear-gradient(135deg,var(--purple),var(--purple-l));color:#fff}
+.lland-price .pbadge{background:var(--gold);color:#7a5a00;font-weight:800;font-size:10px;padding:5px 9px;border-radius:20px;flex:none}
+.lland-final{text-align:center;padding:32px 24px;background:var(--purple);color:#fff;border-top:4px solid var(--purple-d)}
 .lland-final h2{font-size:22px;font-weight:800}
-.lland-final p{opacity:.92;font-weight:600;font-size:14px;margin:8px 0 18px}
-.lland-final .lland-cta{background:var(--gold);color:#3a2a00;box-shadow:0 8px 20px rgba(245,183,49,.35)}
-.lland-foot{display:flex;align-items:center;gap:10px;justify-content:center;padding:22px;color:var(--muted);font-weight:700;font-size:12.5px;text-align:center}
-.login .lland-back{position:absolute;top:calc(env(safe-area-inset-top) + 14px);left:16px;background:rgba(255,255,255,.18);color:#fff;font-weight:800;border-radius:20px;padding:8px 14px;font-size:13px;z-index:10}
+.lland-final p{opacity:.92;font-weight:700;font-size:14px;margin:8px 0 18px}
+.lland-final .lland-cta{background:var(--gold);color:#7a5a00;border-color:var(--gold);border-bottom-color:var(--gold-d)}
+.login .lland-back{position:absolute;top:calc(env(safe-area-inset-top) + 14px);left:16px;background:var(--bg);color:var(--ink);font-weight:800;border-radius:20px;padding:8px 14px;font-size:13px;z-index:10;border:2px solid var(--line);border-bottom:3px solid #D5D5D5}
 .login{flex:1;display:flex;flex-direction:column;justify-content:flex-start;overflow-y:auto;padding:30px 26px 40px;
-  background:linear-gradient(160deg,var(--purple) 0%,#4a2fd6 60%,#3a1fb5 100%);color:#fff;min-height:100vh;min-height:100dvh}
+  background:#fff;color:var(--ink);min-height:100vh;min-height:100dvh}
 .login .logo-wrap{text-align:center;margin-bottom:8px}
-.login h1{font-size:30px;font-weight:800;text-align:center;margin-top:14px}
-.login .tag{text-align:center;opacity:.82;font-weight:600;margin:8px 0 30px;font-size:15px;line-height:1.4}
+.login h1{font-size:30px;font-weight:900;text-align:center;margin-top:14px;color:var(--ink)}
+.login .tag{text-align:center;color:var(--muted);font-weight:700;margin:8px 0 30px;font-size:15px;line-height:1.4}
 .login .lang-sel{display:flex;gap:8px;justify-content:center;margin-bottom:24px}
-.login .lang-sel button{padding:9px 16px;border-radius:30px;background:rgba(255,255,255,.16);font-weight:800;font-size:14px;color:#fff}
-.login .lang-sel button.on{background:#fff;color:var(--purple)}
-.login .role{background:rgba(255,255,255,.12);border-radius:18px;padding:16px;display:flex;align-items:center;gap:14px;margin-bottom:12px;border:2px solid transparent;transition:.15s}
-.login .role.on{background:#fff;color:var(--ink);border-color:var(--gold)}
+.login .lang-sel button{padding:9px 16px;border-radius:30px;background:var(--bg);font-weight:800;font-size:14px;color:var(--muted);border:2px solid var(--line);border-bottom:3px solid #D5D5D5}
+.login .lang-sel button.on{background:var(--purple);color:#fff;border-color:var(--purple);border-bottom-color:var(--purple-d)}
+.login .role{background:var(--bg);border-radius:18px;padding:16px;display:flex;align-items:center;gap:14px;margin-bottom:12px;border:2px solid var(--line);border-bottom:3px solid #D5D5D5;transition:.15s}
+.login .role.on{background:var(--purple-soft);color:var(--ink);border-color:var(--purple);border-bottom-color:var(--purple-d)}
 .login .role .em{font-size:30px}
 .login .role .tx .t{font-weight:800;font-size:16px}
-.login .role .tx .s{font-size:13px;opacity:.8;font-weight:600}
-.login .role.on .tx .s{opacity:.6}
-.login input{width:100%;background:rgba(255,255,255,.16);border:none;border-radius:14px;padding:15px;color:#fff;outline:none;margin-bottom:14px;font-size:16px;font-weight:600}
-.login input::placeholder{color:rgba(255,255,255,.6)}
+.login .role .tx .s{font-size:13px;color:var(--muted);font-weight:700}
+.login .role.on .tx .s{color:var(--muted)}
+.login input{width:100%;background:var(--bg);border:2px solid var(--line);border-bottom:3px solid #D5D5D5;border-radius:14px;padding:15px;color:var(--ink);outline:none;margin-bottom:14px;font-size:16px;font-weight:700}
+.login input::placeholder{color:var(--muted)}
+.login input:focus{border-color:var(--blue);border-bottom-color:var(--blue-d)}
 .prog-row{display:flex;align-items:center;gap:12px;padding:14px 4px;border-bottom:1px solid var(--line)}
 .prog-row:last-child{border-bottom:none}
 .prog-row .pe{font-size:20px}
 .prog-row .pn{flex:1;font-weight:800;font-size:15px}
-.prog-row .pt{font-size:11px;font-weight:800;color:var(--purple);background:rgba(108,77,246,.12);padding:4px 10px;border-radius:20px}
-.login .survey{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:16px;margin-bottom:14px}
+.prog-row .pt{font-size:11px;font-weight:800;color:var(--purple);background:var(--purple-soft);padding:4px 10px;border-radius:20px}
+.login .survey{background:var(--bg);border:2px solid var(--line);border-radius:18px;padding:16px;margin-bottom:14px}
 .login .survey-h{font-weight:800;font-size:15px;margin-bottom:12px;display:flex;flex-direction:column}
-.login .survey-h span{font-weight:600;font-size:12px;opacity:.7;margin-top:2px}
-.login .survey-q{font-weight:700;font-size:13.5px;margin:10px 0 6px;opacity:.95}
+.login .survey-h span{font-weight:700;font-size:12px;color:var(--muted);margin-top:2px}
+.login .survey-q{font-weight:700;font-size:13.5px;margin:10px 0 6px}
 .login .survey .chips{display:flex;gap:8px;margin-bottom:4px}
-.login .survey .chip{flex:1;text-align:center;background:rgba(255,255,255,.14);border-radius:12px;padding:9px;font-weight:700;font-size:14px;cursor:pointer;border:2px solid transparent;color:#fff}
-.login .survey .chip.on{background:#fff;color:var(--purple-d);border-color:#fff}
-.login .auth-result{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:12px 14px;margin-top:12px;font-weight:700;font-size:14px;display:flex;flex-direction:column;gap:3px}
+.login .survey .chip{flex:1;text-align:center;background:#fff;border-radius:12px;padding:9px;font-weight:800;font-size:14px;cursor:pointer;border:2px solid var(--line);border-bottom:3px solid #D5D5D5;color:var(--ink)}
+.login .survey .chip.on{background:var(--purple-soft);color:var(--purple-d);border-color:var(--purple);border-bottom-color:var(--purple-d)}
+.login .auth-result{background:var(--purple-soft);border:2px solid var(--purple-soft);border-radius:14px;padding:12px 14px;margin-top:12px;font-weight:700;font-size:14px;display:flex;flex-direction:column;gap:3px;color:var(--ink)}
 .login .auth-result b{font-size:16px}
-.login .auth-result span{font-weight:600;font-size:12px;opacity:.8}
-.login .start{background:var(--gold);color:#3a2a00;font-weight:800;font-size:17px;padding:16px;border-radius:16px;width:100%;box-shadow:0 8px 20px rgba(245,183,49,.4)}
+.login .auth-result span{font-weight:700;font-size:12px;color:var(--muted)}
+.login .start{background:var(--purple);color:#fff;font-weight:800;font-size:16px;padding:16px;border-radius:16px;width:100%;
+  border:2px solid var(--purple);border-bottom:var(--btn-b) solid var(--purple-d);text-transform:uppercase;letter-spacing:.04em}
+.login .form-h{font-weight:800;font-size:18px;margin:10px 0 4px;color:var(--ink)}
+.login .form-sub{color:var(--muted);font-weight:700;font-size:14px;margin-bottom:14px;line-height:1.4}
+.login .lland-ghost.link{margin-top:12px;background:transparent;color:var(--blue);border:none;border-bottom:none;box-shadow:none}
+.login .lland-ghost.link.sub{margin-top:4px;color:var(--muted);opacity:1}
+.lland-foot{display:flex;align-items:center;gap:10px;justify-content:center;padding:22px;color:var(--muted);font-weight:700;font-size:12.5px;text-align:center}
 
 .empty{text-align:center;padding:40px 20px;color:var(--muted)}
 .empty .em{font-size:46px;margin-bottom:10px}
 .empty p{font-weight:600;font-size:14px;line-height:1.4}
 .fab{position:fixed;right:18px;bottom:150px;width:56px;height:56px;border-radius:18px;background:var(--purple);
-  display:grid;place-items:center;box-shadow:0 10px 22px rgba(108,77,246,.42);z-index:45}
+  border-bottom:4px solid var(--purple-d);display:grid;place-items:center;z-index:45}
 .fab svg{width:28px;height:28px;color:#fff}
 
 /* ===== premium v2 ===== */
-.screen-profile{background:linear-gradient(180deg,#E9F8EC 0%,rgba(245,246,250,0) 44%)}
-.screen-assess{background:linear-gradient(180deg,#E7EEFE 0%,rgba(245,246,250,0) 44%)}
-.screen-home{background:linear-gradient(180deg,#EFECFB 0%,rgba(245,246,250,0) 28%)}
-.screen-journey{background:linear-gradient(180deg,#ECE9FB 0%,rgba(245,246,250,0) 26%)}
-.screen-crm{background:linear-gradient(180deg,#FBF3E6 0%,rgba(245,246,250,0) 30%)}
+.screen-profile{background:linear-gradient(180deg,#E5F8D0 0%,rgba(247,247,247,0) 44%)}
+.screen-assess{background:linear-gradient(180deg,#DDF4FF 0%,rgba(247,247,247,0) 44%)}
+.screen-home{background:linear-gradient(180deg,#E5F8D0 0%,rgba(247,247,247,0) 28%)}
+.screen-journey{background:linear-gradient(180deg,#E5F8D0 0%,rgba(247,247,247,0) 26%)}
+.screen-crm{background:linear-gradient(180deg,#FFF4CC 0%,rgba(247,247,247,0) 30%)}
 .robo{display:block}
-.qitem .ic{box-shadow:0 12px 22px rgba(21,23,43,.18),inset 0 1.5px 0 rgba(255,255,255,.55),inset 0 -7px 14px rgba(0,0,0,.14)}
+.qitem .ic{box-shadow:none}
 .qitem .ic::before{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);z-index:2}
 .char-wrap{text-align:center;position:relative;padding:8px 0 0}
 .char-stage{position:relative;display:inline-block}
-.char-stage .robo{filter:drop-shadow(0 16px 18px rgba(21,23,43,.20))}
-.char-shadow{width:120px;height:18px;border-radius:50%;background:radial-gradient(rgba(21,23,43,.20),transparent 70%);margin:-4px auto 6px}
+.char-stage .robo{filter:drop-shadow(0 8px 12px rgba(0,0,0,.12))}
+.char-shadow{width:120px;height:18px;border-radius:50%;background:radial-gradient(rgba(0,0,0,.12),transparent 70%);margin:-4px auto 6px}
 .rankrow{display:flex;align-items:center;justify-content:space-between;margin-top:6px}
-.rankbadge{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-s);border-radius:30px;padding:6px 8px 6px 6px;font-weight:800;font-size:14px}
-.rankbadge .lv{width:30px;height:30px;border-radius:50%;background:conic-gradient(from 220deg,var(--gold),#f4cf73,var(--gold));color:#5a4300;display:grid;place-items:center;font-size:13px;font-weight:800;border:2px solid #fff;box-shadow:var(--shadow-s)}
-.charbtn{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-s);border-radius:14px;padding:10px 16px;font-weight:800;font-size:14px}
+.rankbadge{display:inline-flex;align-items:center;gap:7px;background:#fff;border:2px solid var(--line);border-bottom:3px solid #D5D5D5;border-radius:30px;padding:6px 8px 6px 6px;font-weight:800;font-size:14px}
+.rankbadge .lv{width:30px;height:30px;border-radius:50%;background:conic-gradient(from 220deg,var(--gold),#ffe066,var(--gold));color:#7a5a00;display:grid;place-items:center;font-size:13px;font-weight:800;border:2px solid #fff}
+.charbtn{background:#fff;border:2px solid var(--line);border-bottom:3px solid #D5D5D5;border-radius:14px;padding:10px 16px;font-weight:800;font-size:14px}
 .ptbar{height:10px;background:var(--line);border-radius:10px;overflow:hidden;margin-top:10px}
-.ptbar>i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#f3cf73)}
-.ptabs{display:flex;background:#EAEBF2;border-radius:16px;padding:5px;margin:16px 0}
+.ptbar>i{display:block;height:100%;background:var(--gold)}
+.ptabs{display:flex;background:#E5E5E5;border-radius:16px;padding:5px;margin:16px 0}
 .ptabs button{flex:1;padding:12px;border-radius:12px;font-weight:800;color:var(--muted);font-size:15px}
-.ptabs button.on{background:#fff;color:var(--ink);box-shadow:var(--shadow-s)}
+.ptabs button.on{background:#fff;color:var(--ink);border:2px solid var(--line);border-bottom:3px solid #D5D5D5}
 .assess-stage{display:flex;flex-direction:column;align-items:center;padding:10px 0 0;position:relative}
-.assess-stage .robo{margin:0 auto;filter:drop-shadow(0 16px 20px rgba(21,23,43,.18))}
-.assess-plat{width:196px;height:70px;margin:-30px auto 0;border-radius:50%;border:2px dashed #C7CBE0;background:radial-gradient(closest-side,rgba(90,67,230,.07),transparent)}
+.assess-stage .robo{margin:0 auto;filter:drop-shadow(0 8px 12px rgba(0,0,0,.12))}
+.assess-plat{width:196px;height:70px;margin:-30px auto 0;border-radius:50%;border:2px dashed #D5D5D5;background:radial-gradient(closest-side,rgba(88,204,2,.08),transparent)}
 .skill{margin:0 0 16px}
 .skill .sh{display:flex;justify-content:space-between;font-weight:800;font-size:14px;margin-bottom:8px}
 .skill .sh .sv{color:var(--purple)}
 .skill .sb{height:13px;background:var(--line);border-radius:10px;overflow:hidden}
-.skill .sb>i{display:block;height:100%;border-radius:10px;background:linear-gradient(90deg,var(--purple-l),var(--purple));transition:width .5s}
-.assess-score{background:linear-gradient(135deg,var(--purple-l),var(--purple-d));color:#fff;border:none;text-align:center;box-shadow:0 14px 30px rgba(90,67,230,.30)}
+.skill .sb>i{display:block;height:100%;border-radius:10px;background:var(--purple);transition:width .5s}
+.assess-score{background:var(--purple);color:#fff;border:none;text-align:center;border-bottom:4px solid var(--purple-d)}
 .assess-score .big{font-size:42px;font-weight:800;letter-spacing:-1px}
 .navrobo{width:30px;height:30px;border-radius:50%;overflow:hidden;border:2px solid transparent}
 .bnav button.on .navrobo{border-color:var(--purple)}
@@ -485,6 +562,7 @@ a{color:var(--purple);text-decoration:none}
 .lock-progs span{background:var(--purple-soft);color:var(--purple);font-weight:800;font-size:12px;padding:6px 11px;border-radius:20px}
 svg.qr-svg{width:200px;height:200px}
 </style>
+<script>try{if(localStorage.getItem('cj_theme')==='dark')document.documentElement.dataset.theme='dark';}catch(e){}</script>
 <!-- ===== Firebase backend (OPTIONAL) =====
      Paste your firebaseConfig below to enable real accounts + cloud sync.
      Until you do, the app runs exactly as before on local storage. -->
@@ -533,6 +611,8 @@ svg.qr-svg{width:200px;height:200px}
 const SVG = {
   coin:'<svg viewBox="0 0 24 24" fill="#F5B731"><circle cx="12" cy="12" r="10"/><path d="M12 6v12M9 9h4a1.5 1.5 0 010 3H9m0 0h4.5a1.5 1.5 0 010 3H9" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>',
   bell:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 8a6 6 0 00-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg>',
+  moon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>',
+  sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>',
   trophy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 010-5H6M18 9h1.5a2.5 2.5 0 000-5H18M6 4h12v5a6 6 0 01-12 0V4zM9 18h6M10 22h4M12 15v3"/></svg>',
   home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg>',
   map:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l-6 2v14l6-2 6 2 6-2V5l-6 2-6-2zM9 5v14M15 7v14"/></svg>',
@@ -565,13 +645,13 @@ function logoSVG(size){ size=size||40; return `
 <svg class="cj-logo" width="${size}" height="${size}" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
  <defs>
   <linearGradient id="cjg" x1="0" y1="0" x2="64" y2="64">
-   <stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#4A2FD6"/>
+   <stop offset="0" stop-color="#89E219"/><stop offset="1" stop-color="#46A302"/>
   </linearGradient>
  </defs>
  <path d="M32 3l24 11v16c0 14-10 25-24 31C18 55 8 44 8 30V14L32 3z" fill="url(#cjg)"/>
- <path d="M32 3l24 11v16c0 14-10 25-24 31C18 55 8 44 8 30V14L32 3z" stroke="#F5B731" stroke-width="2.4"/>
- <path d="M19 40c4-1 6-9 10-9s5 7 9 6 4-12 8-13" stroke="#F5B731" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="1 5" fill="none"/>
- <path d="M32 14l3.2 6.6 7.3.9-5.3 5 1.3 7.2L32 36.4 25.5 39.7l1.3-7.2-5.3-5 7.3-.9L32 14z" fill="#F5B731"/>
+ <path d="M32 3l24 11v16c0 14-10 25-24 31C18 55 8 44 8 30V14L32 3z" stroke="#FFC800" stroke-width="2.4"/>
+ <path d="M19 40c4-1 6-9 10-9s5 7 9 6 4-12 8-13" stroke="#FFC800" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="1 5" fill="none"/>
+ <path d="M32 14l3.2 6.6 7.3.9-5.3 5 1.3 7.2L32 36.4 25.5 39.7l1.3-7.2-5.3-5 7.3-.9L32 14z" fill="#FFC800"/>
 </svg>`; }
 
 /* ---------------- i18n ---------------- */
@@ -592,11 +672,11 @@ const I18N = {
     like:"Нравится", comment:"Комментировать", add_comment:"Добавить комментарий...",
     cal_lessons:"Занятия", cal_comp:"Соревнования", add_event:"Добавить",
     crm:"Оплаты", crm_total:"Всего", crm_paid:"Оплачено", crm_due:"Долг",
-    add_pupil:"Добавить платёж", paid:"Оплачено", due:"Не оплачено", mark_paid:"Отметить оплату", crm_collected:"Собрано", crm_thismonth:"В этом месяце", crm_paid_of:"оплатили", crm_parents:"Родители", crm_payments:"Платежи", crm_child:"Ребёнок", crm_awaiting:"Ожидает оплаты", crm_undo:"Отменить оплату", crm_parent_name:"Имя родителя", crm_child_name:"Имя ребёнка", to_promo:"занятий до повышения", pts_history:"История очков", character:"Персонаж", tab_profile:"Профиль", tab_posts:"Публикации", no_sub:"У вас нет абонемента", assessment:"Оценка", assess_empty:"Проходите занятия, чтобы увидеть оценку", assess_overall:"Готовность робота", assess_book:"Обновить оценку", asx_mech:"Механика и сборка", asx_prog:"Программирование", asx_prob:"Решение задач", asx_comp:"Готовность к соревнованиям", asx_team:"Командная работа", edit:"Изменить", delete:"Удалить", edit_payment:"Изменить платёж", save_changes:"Сохранить", my_robot:"Мой робот", city:"Робо-город Астана", no_posts:"Пока нет публикаций", del_confirm:"Удалить запись?", students:"Ученики", crm_attended:"Посещено", crm_missed:"Пропущено", crm_covered:"Пройдено", crm_att_rate:"Посещаемость", crm_report_since:"Отчёт с 28 июня", crm_journal:"Журнал учеников", school:"Школа", course:"Направление", survey_title:"Определим твой уровень", survey_sub:"3 коротких вопроса", survey_q1:"Собирал ли ты робота раньше?", survey_q2:"Программировал моторы и датчики?", survey_q3:"Участвовал в соревнованиях (FLL/FTC/WRO)?", sv_yes:"Да", sv_no:"Нет", your_level:"Твой уровень", lvl_beginner:"Новичок", lvl_advanced:"Продвинутый", lvl_res_beg:"Начни с трека «Основы» — построим фундамент!", lvl_res_adv:"Ты знаешь основы! Открыт олимпиадный трек 🏆", recommend:"Рекомендуем", open_track:"Открыть трек", olymp_intro:"Олимпиадные программы открыты. Выбери направление:", available:"Доступно", auth_signin:"Войти", auth_signup:"Регистрация", auth_email:"Эл. почта", auth_pass:"Пароль", auth_to_signup:"Нет аккаунта? Регистрация", auth_to_signin:"Уже есть аккаунт? Войти", auth_fill:"Введите почту и пароль", auth_save_title:"Сохрани результат", auth_save_hint:"Создай аккаунт, чтобы сохранить прогресс",
+    add_pupil:"Добавить платёж", paid:"Оплачено", due:"Не оплачено", mark_paid:"Отметить оплату", crm_collected:"Собрано", crm_thismonth:"В этом месяце", crm_paid_of:"оплатили", crm_parents:"Родители", crm_payments:"Платежи", crm_child:"Ребёнок", crm_awaiting:"Ожидает оплаты", crm_undo:"Отменить оплату", crm_parent_name:"Имя родителя", crm_child_name:"Имя ребёнка", to_promo:"занятий до повышения", pts_history:"История очков", character:"Персонаж", tab_profile:"Профиль", tab_posts:"Публикации", no_sub:"У вас нет абонемента", assessment:"Оценка", assess_empty:"Проходите занятия, чтобы увидеть оценку", assess_overall:"Готовность робота", assess_book:"Обновить оценку", asx_mech:"Механика и сборка", asx_prog:"Программирование", asx_prob:"Решение задач", asx_comp:"Готовность к соревнованиям", asx_team:"Командная работа", edit:"Изменить", delete:"Удалить", edit_payment:"Изменить платёж", save_changes:"Сохранить", my_robot:"Мой робот", city:"Робо-город Астана", no_posts:"Пока нет публикаций", del_confirm:"Удалить запись?", students:"Ученики", crm_attended:"Посещено", crm_missed:"Пропущено", crm_covered:"Пройдено", crm_att_rate:"Посещаемость", crm_report_since:"Отчёт с 28 июня", crm_journal:"Журнал учеников", school:"Школа", course:"Направление", survey_title:"Определим твой уровень", survey_sub:"3 коротких вопроса", survey_q1:"Собирал ли ты робота раньше?", survey_q2:"Программировал моторы и датчики?", survey_q3:"Участвовал в соревнованиях (FLL/FTC/WRO)?", sv_yes:"Да", sv_no:"Нет", your_level:"Твой уровень", lvl_beginner:"Новичок", lvl_advanced:"Продвинутый", lvl_res_beg:"Начни с трека «Основы» — построим фундамент!", lvl_res_adv:"Ты знаешь основы! Открыт олимпиадный трек 🏆", recommend:"Рекомендуем", open_track:"Открыть трек", olymp_intro:"Олимпиадные программы открыты. Выбери направление:", available:"Доступно", auth_signin:"Войти", auth_signup:"Регистрация", auth_email:"Эл. почта", auth_pass:"Пароль", auth_to_signup:"Нет аккаунта? Регистрация", auth_to_signin:"Уже есть аккаунт? Войти", auth_fill:"Введите почту и пароль", auth_save_title:"Сохрани результат", auth_save_hint:"Создай аккаунт, чтобы сохранить прогресс", auth_register_title:"Регистрация", auth_register_sub:"Создайте аккаунт и начните обучение", auth_pass_confirm:"Подтвердите пароль", auth_pass_mismatch:"Пароли не совпадают", auth_name_required:"Введите имя", auth_pass_short:"Пароль — минимум 6 символов",
     materials:"Материалы", add_material:"Загрузить материал", upload:"Загрузить файл", download:"Скачать",
-    achievements:"Достижения", locked:"Закрыто", track_locked:"Этот трек скоро откроется", track_locked_hint:"Доступно по подписке школы", upgrade:"Оформить подписку", unit_label:"РАЗДЕЛ", lesson_start:"СТАРТ", unit_locked:"Завершите предыдущий раздел", certificate:"Сертификат", cert_title:"Сертификат о прохождении", cert_unit_done:"Раздел пройден!", cert_for:"подтверждает, что", cert_completed:"успешно завершил(а) раздел", cert_download:"Скачать сертификат", cert_get:"Получить сертификат", cert_points:"баллов набрано", land_desc:"Геймифицированная платформа, где ученики проходят робототехнику шаг за шагом: дорожная карта уроков, баллы, сертификаты и календарь соревнований по робототехнике.", land_cta:"Начать обучение", land_login:"У меня уже есть аккаунт", land_back:"Назад", land_program:"Программа обучения", land_get:"Что вы получите", land_pricing:"Тарифы", f_road:"Дорожная карта уроков в стиле Duolingo", f_pts:"+10 баллов за каждое выполненное задание", f_cert:"Сертификат за каждый пройденный раздел", f_lang:"3 языка: русский, қазақша, English", f_cal:"Календарь соревнований по робототехнике", f_crm:"CRM оплат и материалы для учителей", land_final_t:"Готовы начать путь чемпиона?", land_final_s:"Доступ открывается сразу. Начните обучение.", land_footer:"Сделано для робототехники в Казахстане 🇰🇿", land_more_tracks:"и ещё", open_lesson:"Открыть урок (Canva)", 
+    achievements:"Достижения", locked:"Закрыто", track_locked:"Этот трек скоро откроется", track_locked_hint:"Доступно по подписке школы", upgrade:"Оформить подписку", unit_label:"РАЗДЕЛ", lesson_start:"СТАРТ", unit_locked:"Завершите предыдущий раздел", certificate:"Сертификат", cert_title:"Сертификат о прохождении", cert_unit_done:"Раздел пройден!", cert_for:"подтверждает, что", cert_completed:"успешно завершил(а) раздел", cert_download:"Скачать сертификат", cert_get:"Получить сертификат", cert_points:"баллов набрано", land_desc:"Наша платформа — это не просто LMS. Это скорее сочетание Coursera + Duolingo + Brilliant + Codecademy + Notion + AI-наставника, а не типичный онлайн-курс.", brand_tag:"FIRST · WRO · STEM Projects · Drones · AI · Robotics", land_cta:"Начать обучение", land_login:"У меня уже есть аккаунт", land_back:"Назад", land_program:"Программа обучения", land_th_sec:"№", land_th_name:"Раздел", land_th_lessons:"Уроков", land_get:"Что вы получите", land_pricing:"Тарифы", f_road:"Геймификация обучения в стиле Duolingo", f_pts:"+10 баллов за каждое выполненное задание", f_cert:"Сертификат за каждый пройденный раздел", f_lang:"3 языка: Русский, Қазақша, English", f_cal:"Календарь соревнований по робототехнике", f_crm:"CRM для учителей и руководителей", f_paths:"Структурированные траектории обучения", f_progress:"Отслеживание прогресса и дорожные карты", f_goals:"Обучение, ориентированное на цели", land_req:"Что требуется для обучения?", land_req_1:"Ноутбук или планшет", land_req_2:"Lego Spike Prime", land_req_3:"Интернет-соединение", land_final_t:"Готовы начать путь чемпиона?", land_final_s:"Доступ открывается сразу. Начните обучение.", land_footer:"Сделано в Казахстане 🇰🇿", land_more_tracks:"и ещё", open_lesson:"Открыть урок (Canva)", 
     subs:"Подписки", choose:"Выбрать план", current:"Текущий план", recommended:"Рекомендуем",
-    settings:"Настройки", language:"Язык", logout:"Выйти", role:"Роль",
+    settings:"Настройки", language:"Язык", theme:"Тема", theme_light:"Светлая", theme_dark:"Тёмная", logout:"Выйти", role:"Роль",
     role_teacher:"Учитель", role_admin:"Школа / Админ", role_parent:"Родитель", role_student:"Ученик",
     save:"Сохранить", cancel:"Отмена", title:"Название", date:"Дата", time:"Время", group:"Группа",
     name:"Имя", amount:"Сумма (₸)", plan:"Тариф", location:"Место", type:"Тип", category:"Категория",
@@ -627,11 +707,11 @@ const I18N = {
     like:"Ұнайды", comment:"Пікір", add_comment:"Пікір қосу...",
     cal_lessons:"Сабақтар", cal_comp:"Жарыстар", add_event:"Қосу",
     crm:"Төлемдер", crm_total:"Барлығы", crm_paid:"Төленді", crm_due:"Қарыз",
-    add_pupil:"Төлем қосу", paid:"Төленді", due:"Төленбеген", mark_paid:"Төлемді белгілеу", crm_collected:"Жиналды", crm_thismonth:"Осы айда", crm_paid_of:"төледі", crm_parents:"Ата-аналар", crm_payments:"Төлемдер", crm_child:"Бала", crm_awaiting:"Төлем күтілуде", crm_undo:"Болдырмау", crm_parent_name:"Ата-ана аты", crm_child_name:"Бала аты", to_promo:"сабақ келесі деңгейге", pts_history:"Ұпай тарихы", character:"Кейіпкер", tab_profile:"Профиль", tab_posts:"Жарияланымдар", no_sub:"Сізде абонемент жоқ", assessment:"Бағалау", assess_empty:"Бағалауды көру үшін сабақтардан өтіңіз", assess_overall:"Робот дайындығы", assess_book:"Бағалауды жаңарту", asx_mech:"Механика және құрастыру", asx_prog:"Бағдарламалау", asx_prob:"Есеп шығару", asx_comp:"Жарысқа дайындық", asx_team:"Командалық жұмыс", edit:"Өзгерту", delete:"Жою", edit_payment:"Төлемді өзгерту", save_changes:"Сақтау", my_robot:"Менің роботым", city:"Робо-қала Астана", no_posts:"Әзірге жарияланым жоқ", del_confirm:"Жазбаны жою?", students:"Оқушылар", crm_attended:"Қатысты", crm_missed:"Жіберді", crm_covered:"Өтілді", crm_att_rate:"Қатысу", crm_report_since:"Есеп 28 маусымнан", crm_journal:"Оқушылар журналы", school:"Мектеп", course:"Бағыт", survey_title:"Деңгейіңді анықтайық", survey_sub:"3 қысқа сұрақ", survey_q1:"Бұрын робот құрастырдың ба?", survey_q2:"Моторлар мен сенсорларды бағдарламаладың ба?", survey_q3:"Жарыстарға қатыстың ба (FLL/FTC/WRO)?", sv_yes:"Иә", sv_no:"Жоқ", your_level:"Сенің деңгейің", lvl_beginner:"Жаңадан", lvl_advanced:"Озық", lvl_res_beg:"«Негіздер» трегінен баста — іргетас қалаймыз!", lvl_res_adv:"Негіздерді білесің! Олимпиадалық трек ашылды 🏆", recommend:"Ұсынамыз", open_track:"Тректі ашу", olymp_intro:"Олимпиадалық бағдарламалар ашық. Бағытты таңда:", available:"Қолжетімді", auth_signin:"Кіру", auth_signup:"Тіркелу", auth_email:"Эл. пошта", auth_pass:"Құпиясөз", auth_to_signup:"Аккаунт жоқ па? Тіркелу", auth_to_signin:"Аккаунт бар ма? Кіру", auth_fill:"Пошта мен құпиясөзді енгізіңіз", auth_save_title:"Нәтижені сақта", auth_save_hint:"Прогресті сақтау үшін аккаунт жаса",
+    add_pupil:"Төлем қосу", paid:"Төленді", due:"Төленбеген", mark_paid:"Төлемді белгілеу", crm_collected:"Жиналды", crm_thismonth:"Осы айда", crm_paid_of:"төледі", crm_parents:"Ата-аналар", crm_payments:"Төлемдер", crm_child:"Бала", crm_awaiting:"Төлем күтілуде", crm_undo:"Болдырмау", crm_parent_name:"Ата-ана аты", crm_child_name:"Бала аты", to_promo:"сабақ келесі деңгейге", pts_history:"Ұпай тарихы", character:"Кейіпкер", tab_profile:"Профиль", tab_posts:"Жарияланымдар", no_sub:"Сізде абонемент жоқ", assessment:"Бағалау", assess_empty:"Бағалауды көру үшін сабақтардан өтіңіз", assess_overall:"Робот дайындығы", assess_book:"Бағалауды жаңарту", asx_mech:"Механика және құрастыру", asx_prog:"Бағдарламалау", asx_prob:"Есеп шығару", asx_comp:"Жарысқа дайындық", asx_team:"Командалық жұмыс", edit:"Өзгерту", delete:"Жою", edit_payment:"Төлемді өзгерту", save_changes:"Сақтау", my_robot:"Менің роботым", city:"Робо-қала Астана", no_posts:"Әзірге жарияланым жоқ", del_confirm:"Жазбаны жою?", students:"Оқушылар", crm_attended:"Қатысты", crm_missed:"Жіберді", crm_covered:"Өтілді", crm_att_rate:"Қатысу", crm_report_since:"Есеп 28 маусымнан", crm_journal:"Оқушылар журналы", school:"Мектеп", course:"Бағыт", survey_title:"Деңгейіңді анықтайық", survey_sub:"3 қысқа сұрақ", survey_q1:"Бұрын робот құрастырдың ба?", survey_q2:"Моторлар мен сенсорларды бағдарламаладың ба?", survey_q3:"Жарыстарға қатыстың ба (FLL/FTC/WRO)?", sv_yes:"Иә", sv_no:"Жоқ", your_level:"Сенің деңгейің", lvl_beginner:"Жаңадан", lvl_advanced:"Озық", lvl_res_beg:"«Негіздер» трегінен баста — іргетас қалаймыз!", lvl_res_adv:"Негіздерді білесің! Олимпиадалық трек ашылды 🏆", recommend:"Ұсынамыз", open_track:"Тректі ашу", olymp_intro:"Олимпиадалық бағдарламалар ашық. Бағытты таңда:", available:"Қолжетімді", auth_signin:"Кіру", auth_signup:"Тіркелу", auth_email:"Эл. пошта", auth_pass:"Құпиясөз", auth_to_signup:"Аккаунт жоқ па? Тіркелу", auth_to_signin:"Аккаунт бар ма? Кіру", auth_fill:"Пошта мен құпиясөзді енгізіңіз", auth_save_title:"Нәтижені сақта", auth_save_hint:"Прогресті сақтау үшін аккаунт жаса", auth_register_title:"Тіркелу", auth_register_sub:"Аккаунт құрып, оқуды бастаңыз", auth_pass_confirm:"Құпия сөзді растаңыз", auth_pass_mismatch:"Құпия сөздер сәйкес емес", auth_name_required:"Атыңызды енгізіңіз", auth_pass_short:"Құпия сөз кемінде 6 таңба",
     materials:"Материалдар", add_material:"Материал жүктеу", upload:"Файл жүктеу", download:"Жүктеп алу",
-    achievements:"Жетістіктер", locked:"Жабық", track_locked:"Бұл трек жақында ашылады", track_locked_hint:"Мектеп жазылымымен қолжетімді", upgrade:"Жазылым рәсімдеу", unit_label:"БӨЛІМ", lesson_start:"БАСТАУ", unit_locked:"Алдыңғы бөлімді аяқтаңыз", certificate:"Сертификат", cert_title:"Аяқтағаны туралы сертификат", cert_unit_done:"Бөлім аяқталды!", cert_for:"растайды:", cert_completed:"бөлімді сәтті аяқтады", cert_download:"Сертификатты жүктеу", cert_get:"Сертификат алу", cert_points:"ұпай жиналды", land_desc:"Оқушылар робототехниканы қадамдап өтетін геймификацияланған платформа: сабақтар жол картасы, ұпайлар, сертификаттар және робототехника бойынша жарыстар күнтізбесі.", land_cta:"Оқуды бастау", land_login:"Менде аккаунт бар", land_back:"Артқа", land_program:"Оқу бағдарламасы", land_get:"Сіз не аласыз", land_pricing:"Тарифтер", f_road:"Duolingo стиліндегі сабақтар жол картасы", f_pts:"Әр орындалған тапсырмаға +10 ұпай", f_cert:"Әр аяқталған бөлімге сертификат", f_lang:"3 тіл: русский, қазақша, English", f_cal:"Робототехника бойынша жарыстар күнтізбесі", f_crm:"Төлем CRM және мұғалімдерге материалдар", land_final_t:"Чемпион жолын бастауға дайынсыз ба?", land_final_s:"Қолжетімділік бірден ашылады. Оқуды бастаңыз.", land_footer:"Қазақстан робототехникасы үшін жасалған 🇰🇿", land_more_tracks:"тағы", open_lesson:"Сабақты ашу (Canva)", 
+    achievements:"Жетістіктер", locked:"Жабық", track_locked:"Бұл трек жақында ашылады", track_locked_hint:"Мектеп жазылымымен қолжетімді", upgrade:"Жазылым рәсімдеу", unit_label:"БӨЛІМ", lesson_start:"БАСТАУ", unit_locked:"Алдыңғы бөлімді аяқтаңыз", certificate:"Сертификат", cert_title:"Аяқтағаны туралы сертификат", cert_unit_done:"Бөлім аяқталды!", cert_for:"растайды:", cert_completed:"бөлімді сәтті аяқтады", cert_download:"Сертификатты жүктеу", cert_get:"Сертификат алу", cert_points:"ұпай жиналды", land_desc:"Біздің платформа — жай LMS емес. Бұл Coursera + Duolingo + Brilliant + Codecademy + Notion + AI-теңгеөздің үйлесіміне жақын, әдеттегі онлайн-курстан емес.", brand_tag:"FIRST · WRO · STEM Projects · Drones · AI · Robotics", land_cta:"Оқуды бастау", land_login:"Менде аккаунт бар", land_back:"Артқа", land_program:"Оқу бағдарламасы", land_th_sec:"№", land_th_name:"Бөлім", land_th_lessons:"Сабақ", land_get:"Сіз не аласыз", land_pricing:"Тарифтер", f_road:"Duolingo стиліндегі оқыту геймификациясы", f_pts:"Әр орындалған тапсырмаға +10 ұпай", f_cert:"Әр аяқталған бөлімге сертификат", f_lang:"3 тіл: Русский, Қазақша, English", f_cal:"Робототехника бойынша жарыстар күнтізбесі", f_crm:"Мұғалімдер мен басшыларға арналған CRM", f_paths:"Құрылымдалған оқу траекториялары", f_progress:"Прогресс бақылауы және жол карталары", f_goals:"Мақсатқа бағытталған оқу", land_req:"Оқу үшін не қажет?", land_req_1:"Ноутбук немесе планшет", land_req_2:"Lego Spike Prime", land_req_3:"Интернет байланысы", land_final_t:"Чемпион жолын бастауға дайынсыз ба?", land_final_s:"Қолжетімділік бірден ашылады. Оқуды бастаңыз.", land_footer:"Қазақстанда жасалған 🇰🇿", land_more_tracks:"тағы", open_lesson:"Сабақты ашу (Canva)", 
     subs:"Жазылымдар", choose:"Жоспарды таңдау", current:"Ағымдағы жоспар", recommended:"Ұсынылады",
-    settings:"Баптаулар", language:"Тіл", logout:"Шығу", role:"Рөл",
+    settings:"Баптаулар", language:"Тіл", theme:"Тақырып", theme_light:"Жарық", theme_dark:"Қараңғы", logout:"Шығу", role:"Рөл",
     role_teacher:"Мұғалім", role_admin:"Мектеп / Әкімші", role_parent:"Ата-ана", role_student:"Оқушы",
     save:"Сақтау", cancel:"Бас тарту", title:"Атауы", date:"Күні", time:"Уақыты", group:"Топ",
     name:"Аты", amount:"Сома (₸)", plan:"Тариф", location:"Орны", type:"Түрі", category:"Санат",
@@ -662,11 +742,11 @@ const I18N = {
     like:"Like", comment:"Comment", add_comment:"Add a comment...",
     cal_lessons:"Lessons", cal_comp:"Competitions", add_event:"Add",
     crm:"Payments", crm_total:"Total", crm_paid:"Paid", crm_due:"Due",
-    add_pupil:"Add payment", paid:"Paid", due:"Unpaid", mark_paid:"Mark paid", crm_collected:"Collected", crm_thismonth:"This month", crm_paid_of:"have paid", crm_parents:"Parents", crm_payments:"Payments", crm_child:"Child", crm_awaiting:"Awaiting payment", crm_undo:"Mark unpaid", crm_parent_name:"Parent name", crm_child_name:"Child name", to_promo:"lessons to level up", pts_history:"Points history", character:"Character", tab_profile:"Profile", tab_posts:"Posts", no_sub:"No subscription yet", assessment:"Assessment", assess_empty:"Complete lessons to see your assessment", assess_overall:"Robot readiness", assess_book:"Refresh assessment", asx_mech:"Mechanics & building", asx_prog:"Programming", asx_prob:"Problem solving", asx_comp:"Competition readiness", asx_team:"Teamwork", edit:"Edit", delete:"Delete", edit_payment:"Edit payment", save_changes:"Save changes", my_robot:"My robot", city:"Robo-City Astana", no_posts:"No posts yet", del_confirm:"Delete this record?", students:"Students", crm_attended:"Attended", crm_missed:"Missed", crm_covered:"Covered", crm_att_rate:"Attendance", crm_report_since:"Report since Jun 28", crm_journal:"Student journal", school:"School", course:"Track", survey_title:"Let&apos;s find your level", survey_sub:"3 quick questions", survey_q1:"Have you built a robot before?", survey_q2:"Programmed motors and sensors?", survey_q3:"Competed (FLL/FTC/WRO)?", sv_yes:"Yes", sv_no:"No", your_level:"Your level", lvl_beginner:"Beginner", lvl_advanced:"Advanced", lvl_res_beg:"Start with Fundamentals — let&apos;s build the base!", lvl_res_adv:"You know the basics! Olympiad track unlocked 🏆", recommend:"Recommended", open_track:"Open track", olymp_intro:"Olympiad programs unlocked. Pick a track:", available:"Available", auth_signin:"Sign in", auth_signup:"Sign up", auth_email:"Email", auth_pass:"Password", auth_to_signup:"No account? Sign up", auth_to_signin:"Have an account? Sign in", auth_fill:"Enter email and password", auth_save_title:"Save your result", auth_save_hint:"Create an account to save your progress",
+    add_pupil:"Add payment", paid:"Paid", due:"Unpaid", mark_paid:"Mark paid", crm_collected:"Collected", crm_thismonth:"This month", crm_paid_of:"have paid", crm_parents:"Parents", crm_payments:"Payments", crm_child:"Child", crm_awaiting:"Awaiting payment", crm_undo:"Mark unpaid", crm_parent_name:"Parent name", crm_child_name:"Child name", to_promo:"lessons to level up", pts_history:"Points history", character:"Character", tab_profile:"Profile", tab_posts:"Posts", no_sub:"No subscription yet", assessment:"Assessment", assess_empty:"Complete lessons to see your assessment", assess_overall:"Robot readiness", assess_book:"Refresh assessment", asx_mech:"Mechanics & building", asx_prog:"Programming", asx_prob:"Problem solving", asx_comp:"Competition readiness", asx_team:"Teamwork", edit:"Edit", delete:"Delete", edit_payment:"Edit payment", save_changes:"Save changes", my_robot:"My robot", city:"Robo-City Astana", no_posts:"No posts yet", del_confirm:"Delete this record?", students:"Students", crm_attended:"Attended", crm_missed:"Missed", crm_covered:"Covered", crm_att_rate:"Attendance", crm_report_since:"Report since Jun 28", crm_journal:"Student journal", school:"School", course:"Track", survey_title:"Let&apos;s find your level", survey_sub:"3 quick questions", survey_q1:"Have you built a robot before?", survey_q2:"Programmed motors and sensors?", survey_q3:"Competed (FLL/FTC/WRO)?", sv_yes:"Yes", sv_no:"No", your_level:"Your level", lvl_beginner:"Beginner", lvl_advanced:"Advanced", lvl_res_beg:"Start with Fundamentals — let&apos;s build the base!", lvl_res_adv:"You know the basics! Olympiad track unlocked 🏆", recommend:"Recommended", open_track:"Open track", olymp_intro:"Olympiad programs unlocked. Pick a track:", available:"Available", auth_signin:"Sign in", auth_signup:"Sign up", auth_email:"Email", auth_pass:"Password", auth_to_signup:"No account? Sign up", auth_to_signin:"Have an account? Sign in", auth_fill:"Enter email and password", auth_save_title:"Save your result", auth_save_hint:"Create an account to save your progress", auth_register_title:"Sign up", auth_register_sub:"Create an account and start learning", auth_pass_confirm:"Confirm password", auth_pass_mismatch:"Passwords do not match", auth_name_required:"Enter your name", auth_pass_short:"Password must be at least 6 characters",
     materials:"Materials", add_material:"Upload material", upload:"Upload file", download:"Download",
-    achievements:"Achievements", locked:"Locked", track_locked:"This track is coming soon", track_locked_hint:"Available with a school subscription", upgrade:"Get subscription", unit_label:"UNIT", lesson_start:"START", unit_locked:"Finish the previous unit first", certificate:"Certificate", cert_title:"Certificate of Completion", cert_unit_done:"Unit complete!", cert_for:"this certifies that", cert_completed:"has successfully completed the unit", cert_download:"Download certificate", cert_get:"Get certificate", cert_points:"points earned", land_desc:"A gamified platform where students progress through robotics step by step: a lesson roadmap, points, certificates and a calendar of competitions in robotics.", land_cta:"Start learning", land_login:"I already have an account", land_back:"Back", land_program:"Course program", land_get:"What you get", land_pricing:"Pricing", f_road:"Duolingo-style lesson roadmap", f_pts:"+10 points for every completed task", f_cert:"A certificate for each completed unit", f_lang:"3 languages: Russian, Kazakh, English", f_cal:"Calendar of competitions in robotics", f_crm:"Payments CRM & materials for teachers", land_final_t:"Ready to start the champion\u2019s journey?", land_final_s:"Access opens instantly. Start learning.", land_footer:"Made for robotics in Kazakhstan 🇰🇿", land_more_tracks:"and more", open_lesson:"Open lesson (Canva)", 
+    achievements:"Achievements", locked:"Locked", track_locked:"This track is coming soon", track_locked_hint:"Available with a school subscription", upgrade:"Get subscription", unit_label:"UNIT", lesson_start:"START", unit_locked:"Finish the previous unit first", certificate:"Certificate", cert_title:"Certificate of Completion", cert_unit_done:"Unit complete!", cert_for:"this certifies that", cert_completed:"has successfully completed the unit", cert_download:"Download certificate", cert_get:"Get certificate", cert_points:"points earned", land_desc:"Our platform is not just an LMS. It's closer to a combination of Coursera + Duolingo + Brilliant + Codecademy + Notion + an AI mentor, rather than a typical online course.", brand_tag:"FIRST · WRO · STEM Projects · Drones · AI · Robotics", land_cta:"Start learning", land_login:"I already have an account", land_back:"Back", land_program:"Course program", land_th_sec:"#", land_th_name:"Section", land_th_lessons:"Lessons", land_get:"What you get", land_pricing:"Pricing", f_road:"Duolingo-style learning gamification", f_pts:"+10 points for every completed task", f_cert:"A certificate for each completed unit", f_lang:"3 languages: Russian, Kazakh, English", f_cal:"Calendar of competitions in robotics", f_crm:"CRM for teachers and leaders", f_paths:"Structured learning paths", f_progress:"Progress tracking and roadmaps", f_goals:"Goal-oriented learning", land_req:"What do you need to get started?", land_req_1:"Laptop or tablet", land_req_2:"Lego Spike Prime", land_req_3:"Internet connection", land_final_t:"Ready to start the champion\u2019s journey?", land_final_s:"Access opens instantly. Start learning.", land_footer:"Made in Kazakhstan 🇰🇿", land_more_tracks:"and more", open_lesson:"Open lesson (Canva)", 
     subs:"Subscriptions", choose:"Choose plan", current:"Current plan", recommended:"Recommended",
-    settings:"Settings", language:"Language", logout:"Log out", role:"Role",
+    settings:"Settings", language:"Language", theme:"Theme", theme_light:"Light", theme_dark:"Dark", logout:"Log out", role:"Role",
     role_teacher:"Teacher", role_admin:"School / Admin", role_parent:"Parent", role_student:"Student",
     save:"Save", cancel:"Cancel", title:"Title", date:"Date", time:"Time", group:"Group",
     name:"Name", amount:"Amount (₸)", plan:"Plan", location:"Location", type:"Type", category:"Category",
@@ -690,6 +770,15 @@ const MONTHS={
   en:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
 };
 const WD={ ru:["Пн","Вт","Ср","Чт","Пт","Сб","Вс"], kk:["Дс","Сс","Ср","Бс","Жм","Сб","Жс"], en:["Mo","Tu","We","Th","Fr","Sa","Su"] };
+const LAND_PROGRAM=[
+  {title:{ru:'Основы робототехники',kk:'Робототехника негіздері',en:'Robotics Fundamentals'},lessons:18},
+  {title:{ru:'3D моделирование и 3D принтеры',kk:'3D модельдеу және 3D принтерлер',en:'3D Modeling & 3D Printers'},lessons:15},
+  {title:{ru:'Олимпиадная робототехника',kk:'Олимпиадалық робототехника',en:'Competition Robotics'},lessons:25},
+  {title:{ru:'STEM Projects',kk:'STEM Projects',en:'STEM Projects'},lessons:20},
+  {title:{ru:'AI & Vibe Coding',kk:'AI & Vibe Coding',en:'AI & Vibe Coding'},lessons:15},
+  {title:{ru:'Mobile App Development',kk:'Mobile App Development',en:'Mobile App Development'},lessons:18},
+  {title:{ru:'Startups & MVP',kk:'Startups & MVP',en:'Startups & MVP'},lessons:10},
+];
 /* ---------------- STATE & SEED ---------------- */
 const KEY='champions_journey_v2';
 let S=null;
@@ -698,7 +787,7 @@ function seed(){
   return {
     user:null, lang:'ru', points:0, friendsOn:false, plan:'teacher',
     tracks:[
-      { id:'fund', name:{ru:'Основы',kk:'Негіздер',en:'Fundamentals'}, color:'#6C4DF6',
+      { id:'fund', name:{ru:'Основы',kk:'Негіздер',en:'Fundamentals'}, color:'#58CC02',
         chapters:[
           { id:'w1', title:{ru:'Первая неделя',kk:'Бірінші апта',en:'Week 1'}, icon:'robot',
             lessons:[
@@ -724,7 +813,7 @@ function seed(){
               {id:'w4l2',title:{ru:'Сумо',kk:'Сумо',en:'Sumo challenge'},link:'https://canva.link/azgilhmb93tl1yv',min:60,done:false},
             ]},
         ]},
-      { id:'olymp', locked:true, name:{ru:'Олимпиадная робототехника',kk:'Олимпиадалық робототехника',en:'Olympiad Robotics'}, color:'#5A43E6',
+      { id:'olymp', locked:true, name:{ru:'Олимпиадная робототехника',kk:'Олимпиадалық робототехника',en:'Olympiad Robotics'}, color:'#46A302',
         programs:['FLL Explore','FLL Challenge','FTC','Drones','VEX','Fibonacci','RGT','KazRobotics'], chapters:[] },
     ],
     posts:[
@@ -826,7 +915,7 @@ const app=()=>document.getElementById('app');
 
 /* ===== unique robot avatars ===== */
 function hashStr(s){ s=String(s||''); let h=2166136261; for(let i=0;i<s.length;i++){ h^=s.charCodeAt(i); h=Math.imul(h,16777619); } return h>>>0; }
-const ROBO_PALS=[['#8b78f5','#5A43E6'],['#56a8ff','#2D7FF9'],['#34c98f','#179E6E'],['#f59a52','#e0622a'],['#f5bd4a','#E0A52A'],['#ff86a6','#e0496f'],['#52d6dc','#1aa0b0'],['#a98bf5','#7038d6'],['#7cc77a','#3f9e4a'],['#ff9d5c','#e87a2a']];
+const ROBO_PALS=[['#89E219','#46A302'],['#56a8ff','#1CB0F6'],['#34c98f','#58CC02'],['#f59a52','#e0622a'],['#f5bd4a','#FFC800'],['#ff86a6','#e0496f'],['#52d6dc','#1aa0b0'],['#a98bf5','#46A302'],['#7cc77a','#3f9e4a'],['#ff9d5c','#e87a2a']];
 function robotAvatar(seed,size){
   size=size||44; const h=hashStr(seed); const p=ROBO_PALS[h%ROBO_PALS.length];
   const eye=h%4, mouth=(h>>2)%4, ant=(h>>5)%3, light=(h>>7)%2; const id='r'+(h%99999);
@@ -866,7 +955,7 @@ function robotAvatar(seed,size){
 function qrSVG(size){
   size=size||190; const n=21; const cell=size/n; let rects='';
   const h=hashStr('attend-'+isoDay(0));
-  function finder(fx,fy){ return `<rect x="${fx*cell}" y="${fy*cell}" width="${7*cell}" height="${7*cell}" rx="${cell}" fill="#15172B"/><rect x="${(fx+1)*cell}" y="${(fy+1)*cell}" width="${5*cell}" height="${5*cell}" rx="${cell*0.6}" fill="#fff"/><rect x="${(fx+2)*cell}" y="${(fy+2)*cell}" width="${3*cell}" height="${3*cell}" rx="${cell*0.4}" fill="#5A43E6"/>`; }
+  function finder(fx,fy){ return `<rect x="${fx*cell}" y="${fy*cell}" width="${7*cell}" height="${7*cell}" rx="${cell}" fill="#4B4B4B"/><rect x="${(fx+1)*cell}" y="${(fy+1)*cell}" width="${5*cell}" height="${5*cell}" rx="${cell*0.6}" fill="#fff"/><rect x="${(fx+2)*cell}" y="${(fy+2)*cell}" width="${3*cell}" height="${3*cell}" rx="${cell*0.4}" fill="#58CC02"/>`; }
   for(let y=0;y<n;y++){ for(let x=0;x<n;x++){
     const inF=(x<8&&y<8)||(x>n-9&&y<8)||(x<8&&y>n-9);
     if(inF) continue;
@@ -940,6 +1029,7 @@ function topbar(){
       <div class="sub">${SUB?'':t('appsub')}</div></div>
     </div>
     <div class="pill">${SVG.coin}<span>${S.points}</span></div>
+    ${themeToggleBtn()}
     <button class="icon-btn" onclick="toast(t('upcoming'))">${SVG.bell}</button>
   </div>`;
 }
@@ -980,6 +1070,7 @@ function renderLogin(){
   const roles=[['teacher','👨‍🏫'],['admin','🏫'],['parent','👪'],['student','🧑‍🎓']];
   app().innerHTML=`<div class="login">
     <button class="lland-back" onclick="backToLanding()">← ${t('land_back')}</button>
+    <div class="login-actions">${themeToggleBtn()}</div>
     <div class="lang-sel">
       ${['ru','kk','en'].map(l=>`<button class="${LANG===l?'on':''}" onclick="setLang('${l}',true)">${l==='ru'?'Рус':l==='kk'?'Қаз':'Eng'}</button>`).join('')}
     </div>
@@ -1003,39 +1094,76 @@ function renderLogin(){
       </div>`).join('')}
     </div>` : '' }
     <button class="start" onclick="doLogin()">${t('start')} →</button>
-    ${ window.CJ_CLOUD ? `<button class="lland-ghost" style="margin-top:10px;background:none;color:#fff;opacity:.8" onclick="showAuthDirect()">${t('auth_to_signin')}</button>` : '' }
+    ${ window.CJ_CLOUD ? `<button class="lland-ghost link" onclick="showAuthDirect()">${t('auth_to_signin')}</button>` : '' }
   </div>`;
 }
 function pickRole(r){ LOGIN_ROLE=r; renderLogin(); }
+function pickRoleAuth(r){ LOGIN_ROLE=r; renderAuth(); }
+function authLangSel(){ return `<div class="lang-sel">${['ru','kk','en'].map(l=>`<button class="${LANG===l?'on':''}" onclick="setLang('${l}',true)">${l==='ru'?'Рус':l==='kk'?'Қаз':'Eng'}</button>`).join('')}</div>`; }
+function authRolesHtml(pickFn){
+  const roles=[['teacher','👨‍🏫'],['admin','🏫'],['parent','👪'],['student','🧑‍🎓']];
+  return roles.map(([r,em])=>`<div class="role ${LOGIN_ROLE===r?'on':''}" onclick="${pickFn}('${r}')">
+    <div class="em">${em}</div><div class="tx"><div class="t">${t('role_'+r)}</div><div class="s">${t('role_'+r+'_d')}</div></div></div>`).join('');
+}
+function authSurveyHtml(){
+  if(LOGIN_ROLE!=='student') return '';
+  return `<div class="survey"><div class="survey-h">${t('survey_title')}<span>${t('survey_sub')}</span></div>
+    ${[['sv_q1','survey_q1'],['sv_q2','survey_q2'],['sv_q3','survey_q3']].map(([id,q])=>`
+    <div class="survey-q">${t(q)}</div><div class="chips" id="${id}">
+      <div class="chip" onclick="pickChip(this)" data-v="1">${t('sv_yes')}</div>
+      <div class="chip on" onclick="pickChip(this)" data-v="0">${t('sv_no')}</div>
+    </div>`).join('')}</div>`;
+}
+function applyStudentSurvey(){
+  const score=(+chipVal('sv_q1')||0)+(+chipVal('sv_q2')||0)+(+chipVal('sv_q3')||0);
+  const advanced=score>=2;
+  S.user.level=advanced?'advanced':'beginner';
+  const olymp=S.tracks.find(x=>x.id==='olymp');
+  if(advanced && olymp){ olymp.locked=false; S.user.track='olymp'; }
+  else { S.user.track='fund'; }
+  S.user.surveyMsg=advanced?t('lvl_res_adv'):t('lvl_res_beg');
+}
+function buildAuthUser(){
+  const n=(document.getElementById('authName')?.value||'').trim();
+  if(!n) return false;
+  S.user={ name:n, role:LOGIN_ROLE };
+  if(LOGIN_ROLE==='student') applyStudentSurvey();
+  if(!S.coach||!S.coach.length) S.coach=[{from:'ai',text:t('coach_greet')}];
+  return true;
+}
 function enterApp(){ LANDING=false; renderLogin(); }
+function enterExistingAccount(){ LANDING=false; AUTH_MODE='in'; if(window.CJ_CLOUD) renderAuth(); else renderLogin(); }
 function backToLanding(){ LANDING=true; renderLanding(); }
 function renderLanding(){
-  const fund=S.tracks.find(x=>x.id==='fund'); const units=fund?fund.chapters:[];
   const langSel=`<div class="lland-lang">${['ru','kk','en'].map(l=>`<button class="${LANG===l?'on':''}" onclick="setLang('${l}',true)">${l==='ru'?'Рус':l==='kk'?'Қаз':'Eng'}</button>`).join('')}</div>`;
-  const feats=[['🗺️',t('f_road')],['⭐',t('f_pts')],['🎓',t('f_cert')],['🌐',t('f_lang')],['📅',t('f_cal')],['💳',t('f_crm')]];
-  const locked=S.tracks.filter(x=>x.locked).map(x=>L(x.name));
+  const feats=[['🗺️',t('f_road')],['⭐',t('f_pts')],['🎓',t('f_cert')],['🌐',t('f_lang')],['📅',t('f_cal')],['💳',t('f_crm')],['📚',t('f_paths')],['📊',t('f_progress')],['🎯',t('f_goals')]];
+  const programTable=`<div class="lland-table-wrap"><table class="lland-table"><thead><tr>
+    <th>${t('land_th_sec')}</th><th>${t('land_th_name')}</th><th>${t('land_th_lessons')}</th>
+  </tr></thead><tbody>${LAND_PROGRAM.map((u,i)=>`<tr>
+    <td>${i+1}</td><td>${L(u.title)}</td><td>${u.lessons}</td>
+  </tr>`).join('')}</tbody></table></div>`;
+  const reqs=[['💻',t('land_req_1')],['🤖',t('land_req_2')],['📶',t('land_req_3')]];
   app().innerHTML=`<div class="landing">
-    <div class="lland-top">${logoSVG(32)}<div class="lland-brand">Champion's Journey</div>${langSel}</div>
+    <div class="lland-top">${logoSVG(32)}<div class="lland-brand">Champion's Journey</div><div class="lland-top-end">${themeToggleBtn()}${langSel}</div></div>
     <div class="lland-hero">
       ${logoSVG(74)}
       <h1>CHAMPION'S<br>JOURNEY</h1>
-      <div class="lland-sub">${t('appsub')} · FIRST · WRO · STEM 🇰🇿</div>
+      <div class="lland-sub">${t('brand_tag')}</div>
       <p>${t('land_desc')}</p>
       <button class="lland-cta" onclick="enterApp()">${t('land_cta')} →</button>
-      <button class="lland-ghost" onclick="enterApp()">${t('land_login')}</button>
+      <button class="lland-ghost" onclick="enterExistingAccount()">${t('land_login')}</button>
     </div>
     <div class="lland-sec">
       <h2>${t('land_program')}</h2>
-      ${units.map((u,i)=>`<div class="lland-unit"><div class="ln">${i+1}</div><div class="lt"><div class="t">${L(u.title)}</div><div class="s">${u.lessons.length} ${t('lessons_n')}</div></div></div>`).join('')}
-      <div class="lland-more">${t('land_more_tracks')}: ${locked.map(n=>n+' 🔒').join(' · ')}</div>
+      ${programTable}
     </div>
     <div class="lland-sec lland-get">
       <h2>${t('land_get')}</h2>
       ${feats.map(([em,tx])=>`<div class="lland-feat"><span class="fe">${em}</span><span>${tx}</span></div>`).join('')}
     </div>
-    <div class="lland-sec">
-      <h2>${t('land_pricing')}</h2>
-      ${PLANS.map(p=>`<div class="lland-price ${p.feat?'feat':''}"><div><div class="pn">${L(p.name)}</div><div class="pp">${p.price} ₸ <small>/ ${L(p.per)}</small></div></div>${p.feat?`<div class="pbadge">${t('recommended')}</div>`:''}</div>`).join('')}
+    <div class="lland-sec lland-req">
+      <h2>${t('land_req')}</h2>
+      ${reqs.map(([em,tx])=>`<div class="lland-feat"><span class="fe">${em}</span><span>${tx}</span></div>`).join('')}
     </div>
     <div class="lland-final">
       <h2>${t('land_final_t')}</h2>
@@ -1045,19 +1173,11 @@ function renderLanding(){
     <div class="lland-foot">${logoSVG(26)}<div>${t('land_footer')}</div></div>
   </div>`;
 }
-function setLang(l,relogin){ LANG=l; S.lang=l; save(); if(relogin) renderLogin(); else render(); }
+function setLang(l,relogin){ LANG=l; S.lang=l; save(); if(relogin){ if(document.getElementById('authEmail')) renderAuth(); else renderLogin(); } else render(); }
 function doLogin(){
   const n=(document.getElementById('loginName').value||'').trim();
   S.user={ name:n||t('role_'+LOGIN_ROLE), role:LOGIN_ROLE };
-  if(LOGIN_ROLE==='student'){
-    const score=(+chipVal('sv_q1')||0)+(+chipVal('sv_q2')||0)+(+chipVal('sv_q3')||0);
-    const advanced=score>=2;
-    S.user.level=advanced?'advanced':'beginner';
-    const olymp=S.tracks.find(x=>x.id==='olymp');
-    if(advanced && olymp){ olymp.locked=false; S.user.track='olymp'; }
-    else { S.user.track='fund'; }
-    S.user.surveyMsg=advanced?t('lvl_res_adv'):t('lvl_res_beg');
-  }
+  if(LOGIN_ROLE==='student') applyStudentSurvey();
   S.coach=[{from:'ai',text:t('coach_greet')}];
   save();
   if(window.CJ_CLOUD && !CJ_UID){ AUTH_MODE='up'; renderAuth(); return; }
@@ -1085,7 +1205,7 @@ function viewHome(){
   </div>` }
 
   <div class="qgrid" style="margin-top:18px">
-    ${qitem('linear-gradient(135deg,#7d6bf0,#5A43E6)', SVG.qr, t('attend'), "openSheet('qr')")}
+    ${qitem('linear-gradient(135deg,#89E219,#46A302)', SVG.qr, t('attend'), "openSheet('qr')")}
     ${qitem('linear-gradient(135deg,#27c08a,#179E6E)', SVG.steps, t('progress'), "nav('journey')")}
     ${ isStaff() ? qitem('linear-gradient(135deg,#f0b44a,#E0A52A)', SVG.money, t('crm'), "openSub('crm')") : qitem('linear-gradient(135deg,#f0b44a,#E0A52A)', SVG.steps, t('assessment'), "openSub('assess')") }
     ${qitem('linear-gradient(135deg,#46a0ff,#2D7FF9)', SVG.grid, t('more'), "nav('profile')") }
@@ -1100,7 +1220,7 @@ function viewHome(){
   ${ S.friendsOn ? '' : `
   <div class="soft" style="margin-top:16px">
     <div class="avatars">
-      <div class="av mono" style="background:linear-gradient(135deg,#7d6bf0,#5A43E6)">${SVG.user}</div>
+      <div class="av mono" style="background:linear-gradient(135deg,#89E219,#46A302)">${SVG.user}</div>
       <div class="av mono" style="background:linear-gradient(135deg,#46a0ff,#2D7FF9)">${SVG.user}</div>
       <div class="av mono" style="background:linear-gradient(135deg,#27c08a,#179E6E)">${SVG.user}</div>
     </div>
@@ -1240,7 +1360,7 @@ function certSVG(name, unitTitle){
   const pts=S.points;
   return `<svg viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg" font-family="Manrope,Arial,sans-serif">
    <defs><linearGradient id="cg" x1="0" y1="0" x2="600" y2="420">
-     <stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#4A2FD6"/></linearGradient></defs>
+     <stop offset="0" stop-color="#89E219"/><stop offset="1" stop-color="#46A302"/></linearGradient></defs>
    <rect width="600" height="420" rx="20" fill="#ffffff"/>
    <rect x="14" y="14" width="572" height="392" rx="14" fill="none" stroke="#F5B731" stroke-width="3"/>
    <rect x="22" y="22" width="556" height="376" rx="10" fill="none" stroke="#EFEAFF" stroke-width="1.5"/>
@@ -1249,7 +1369,7 @@ function certSVG(name, unitTitle){
    <text x="300" y="150" text-anchor="middle" font-size="14" letter-spacing="3" fill="#8A8A99" font-weight="700">CHAMPION'S JOURNEY</text>
    <text x="300" y="184" text-anchor="middle" font-size="26" fill="#171724" font-weight="800">${esc(t('cert_title'))}</text>
    <text x="300" y="214" text-anchor="middle" font-size="13" fill="#8A8A99" font-weight="600">${esc(t('cert_for'))}</text>
-   <text x="300" y="252" text-anchor="middle" font-size="30" fill="#6C4DF6" font-weight="800">${esc(name)}</text>
+   <text x="300" y="252" text-anchor="middle" font-size="30" fill="#58CC02" font-weight="800">${esc(name)}</text>
    <text x="300" y="284" text-anchor="middle" font-size="13" fill="#8A8A99" font-weight="600">${esc(t('cert_completed'))}</text>
    <text x="300" y="312" text-anchor="middle" font-size="20" fill="#171724" font-weight="800">${esc(unitTitle)}</text>
    <text x="300" y="356" text-anchor="middle" font-size="13" fill="#F5B731" font-weight="800">★ ${pts} ${esc(t('cert_points'))}</text>
@@ -1325,7 +1445,7 @@ function viewCal(){
   for(let d=1;d<=days;d++){
     const iso=isoDate(y,m,d);
     const evs=ev.filter(x=>x.date===iso);
-    const dots=evs.slice(0,3).map(x=>{const col=x.kind==='comp'?({fll:'#2b6fff',ftc:'#e07b1c',wro:'#1d9c54'}[x.type]||'#6C4DF6'):'#6C4DF6';return `<i style="background:${col}"></i>`;}).join('');
+    const dots=evs.slice(0,3).map(x=>{const col=x.kind==='comp'?({fll:'#2b6fff',ftc:'#e07b1c',wro:'#1d9c54'}[x.type]||'#58CC02'):'#58CC02';return `<i style="background:${col}"></i>`;}).join('');
     cells+=`<div class="day ${iso===today?'today':''}">${d}${dots?`<span class="ev">${dots}</span>`:''}</div>`;
   }
   const monthEvents = ev.filter(x=>{const [yy,mm]=x.date.split('-').map(Number);return yy===y&&mm===m+1;}).sort((a,b)=>a.date.localeCompare(b.date));
@@ -1415,10 +1535,10 @@ function togglePaid(id){ const p=S.pupils.find(x=>x.id===id); if(!p)return;
 
 /* ---------------- MATERIALS ---------------- */
 function viewMaterials(){
-  const colors={fll:'#2b6fff',ftc:'#e07b1c',wro:'#1d9c54',lesson:'#6C4DF6'};
+  const colors={fll:'#2b6fff',ftc:'#e07b1c',wro:'#1d9c54',lesson:'#58CC02'};
   return `
   ${S.materials.length?S.materials.map(m=>`<div class="mrow">
-    <div class="ic" style="background:${colors[m.cat]||'#6C4DF6'}">${m.type==='video'?SVG.video:SVG.doc}</div>
+    <div class="ic" style="background:${colors[m.cat]||'#58CC02'}">${m.type==='video'?SVG.video:SVG.doc}</div>
     <div class="info"><div class="t">${esc(L(m.title))}</div><div class="s">${(m.cat||'').toUpperCase()} · ${m.fileName||''}</div></div>
     ${m.dataUrl?`<a class="btn sm ghost" href="${m.dataUrl}" download="${esc(m.fileName||'file')}">${t('download')}</a>`:`<button class="btn sm ghost" onclick="toast('${t('download')}')">${t('download')}</button>`}
   </div>`).join(''):`<div class="empty"><div class="em">📂</div><p>${t('no_materials')}</p></div>`}
@@ -1488,8 +1608,8 @@ function viewProfile(){
   }
   menu+=pmRow('assess', SVG.steps, 'linear-gradient(135deg,#27c08a,#179E6E)', t('assessment'));
   menu+=pmRow('achievements', SVG.trophy, 'linear-gradient(135deg,#f0b44a,#E0A52A)', t('achievements'));
-  menu+=pmRow('subs', SVG.crown, 'linear-gradient(135deg,#7d6bf0,#5A43E6)', t('subs'));
-  menu+=pmRow('coach', SVG.chat, 'linear-gradient(135deg,#7d6bf0,#5A43E6)', t('coach_title'));
+  menu+=pmRow('subs', SVG.crown, 'linear-gradient(135deg,#89E219,#46A302)', t('subs'));
+  menu+=pmRow('coach', SVG.chat, 'linear-gradient(135deg,#89E219,#46A302)', t('coach_title'));
   const tabBtns=`<div class="ptabs">
     <button class="${PROFILE_TAB==='profile'?'on':''}" onclick="setPTab('profile')">${t('tab_profile')}</button>
     <button class="${PROFILE_TAB==='posts'?'on':''}" onclick="setPTab('posts')">${t('tab_posts')}</button>
@@ -1558,6 +1678,13 @@ function viewAssess(){
 /* ---------------- SETTINGS ---------------- */
 function viewSettings(){
   return `
+  <div class="card">
+    <div style="font-weight:800;margin-bottom:12px">${t('theme')}</div>
+    <div class="chips">
+      <div class="chip ${!isDark()?'on':''}" onclick="setTheme('light')">${t('theme_light')}</div>
+      <div class="chip ${isDark()?'on':''}" onclick="setTheme('dark')">${t('theme_dark')}</div>
+    </div>
+  </div>
   <div class="card">
     <div style="font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:8px">${SVG.globe} ${t('language')}</div>
     <div class="chips">
@@ -1756,6 +1883,43 @@ function unlock(cond){
 }
 function checkPointBadges(){ if(S.points>=100)unlock('pts100'); if(S.points>=500)unlock('pts500'); }
 
+/* ---------------- THEME ---------------- */
+const THEME_KEY='cj_theme';
+function isDark(){ return document.documentElement.dataset.theme==='dark'; }
+function themeIcon(){ return isDark()?SVG.sun:SVG.moon; }
+function themeToggleBtn(){ return `<button class="icon-btn" data-theme-toggle onclick="toggleTheme()" title="${t('theme')}" aria-label="${t('theme')}">${themeIcon()}</button>`; }
+function applyThemeColor(){
+  const m=document.querySelector('meta[name="theme-color"]');
+  if(m) m.content=isDark()?'#131F24':'#58CC02';
+}
+function loadTheme(){
+  try{
+    if(localStorage.getItem(THEME_KEY)==='dark') document.documentElement.dataset.theme='dark';
+    else delete document.documentElement.dataset.theme;
+  }catch(e){}
+  applyThemeColor();
+}
+function toggleTheme(){
+  if(isDark()){ delete document.documentElement.dataset.theme; try{ localStorage.setItem(THEME_KEY,'light'); }catch(e){} }
+  else { document.documentElement.dataset.theme='dark'; try{ localStorage.setItem(THEME_KEY,'dark'); }catch(e){} }
+  applyThemeColor();
+  rerenderAfterTheme();
+}
+function setTheme(mode){
+  if(mode==='dark') document.documentElement.dataset.theme='dark';
+  else delete document.documentElement.dataset.theme;
+  try{ localStorage.setItem(THEME_KEY,mode); }catch(e){}
+  applyThemeColor();
+  render();
+}
+function rerenderAfterTheme(){
+  if(S&&S.user) render();
+  else if(LANDING) renderLanding();
+  else if(document.getElementById('authEmail')) renderAuth();
+  else renderLogin();
+}
+loadTheme();
+
 /* ---------------- BIND / INIT ---------------- */
 function bindScreen(){ /* reserved for future delegated listeners */ }
 
@@ -1779,28 +1943,63 @@ function boot(){
   }
 }
 function renderAuth(){
-  const lvl = (S.user && S.user.level) ? `<div class="auth-result">${t('your_level')}: <b>${t('lvl_'+S.user.level)} ${S.user.level==='advanced'?'🏆':'🚀'}</b><span>${t('auth_save_hint')}</span></div>` : '';
-  app().innerHTML=`<div class="login">
-    <div class="logo-wrap" style="margin-top:14px">${logoSVG(72)}<h1>Champion's Journey</h1></div>
-    <div class="tag">${t('appsub')} 🇰🇿</div>
-    ${lvl}
-    <div style="font-weight:800;margin:18px 0 10px">${AUTH_MODE==='in'?t('auth_signin'):t('auth_save_title')}</div>
+  const head=`<button class="lland-back" onclick="authBack()">← ${t('land_back')}</button>
+    <div class="login-actions">${themeToggleBtn()}</div>
+    ${authLangSel()}
+    <div class="logo-wrap">${logoSVG(72)}<h1>Champion's Journey</h1></div>`;
+  let body='';
+  if(AUTH_MODE==='in'){
+    body=`<div class="form-h">${t('auth_signin')}</div>
     <input id="authEmail" type="email" autocomplete="email" placeholder="${t('auth_email')}">
     <input id="authPass" type="password" autocomplete="current-password" placeholder="${t('auth_pass')}">
-    <button class="start" onclick="doCloudAuth()">${AUTH_MODE==='in'?t('auth_signin'):t('auth_signup')} →</button>
-    <button class="lland-ghost" style="margin-top:12px;background:none;color:#fff;opacity:.85" onclick="toggleAuth()">${AUTH_MODE==='in'?t('auth_to_signup'):t('auth_to_signin')}</button>
-    <button class="lland-ghost" style="margin-top:4px;background:none;color:#fff;opacity:.6" onclick="authBack()">← ${t('land_back')}</button>
-  </div>`;
+    <button class="start" onclick="doCloudAuth()">${t('auth_signin')} →</button>
+    <button class="lland-ghost link" onclick="toggleAuth()">${t('auth_to_signup')}</button>`;
+  } else if(S.user){
+    const lvl=S.user.level?`<div class="auth-result">${t('your_level')}: <b>${t('lvl_'+S.user.level)} ${S.user.level==='advanced'?'🏆':'🚀'}</b><span>${t('auth_save_hint')}</span></div>`:'';
+    body=`${lvl}
+    <div class="form-h">${t('auth_save_title')}</div>
+    <p class="form-sub">${t('auth_save_hint')}</p>
+    <input id="authEmail" type="email" autocomplete="email" placeholder="${t('auth_email')}">
+    <input id="authPass" type="password" autocomplete="new-password" placeholder="${t('auth_pass')}">
+    <button class="start" onclick="doCloudAuth()">${t('auth_signup')} →</button>`;
+  } else {
+    body=`<div class="form-h">${t('auth_register_title')}</div>
+    <p class="form-sub">${t('auth_register_sub')}</p>
+    <div style="font-weight:800;margin-bottom:10px">${t('choose_role')}</div>
+    ${authRolesHtml('pickRoleAuth')}
+    <div style="font-weight:800;margin:16px 0 8px">${t('your_name')}</div>
+    <input id="authName" placeholder="${t('your_name')}" value="">
+    ${authSurveyHtml()}
+    <input id="authEmail" type="email" autocomplete="email" placeholder="${t('auth_email')}">
+    <input id="authPass" type="password" autocomplete="new-password" placeholder="${t('auth_pass')}">
+    <input id="authPass2" type="password" autocomplete="new-password" placeholder="${t('auth_pass_confirm')}">
+    <button class="start" onclick="doCloudAuth()">${t('auth_signup')} →</button>
+    <button class="lland-ghost link" onclick="toggleAuth()">${t('auth_to_signin')}</button>`;
+  }
+  app().innerHTML=`<div class="login">${head}${body}</div>`;
 }
 function authBack(){ if(S.user){ LANDING=false; renderLogin(); } else { backToLanding(); } }
-function showAuthDirect(){ AUTH_MODE='in'; renderAuth(); }
+function showAuthDirect(){ LANDING=false; AUTH_MODE='in'; renderAuth(); }
 function toggleAuth(){ AUTH_MODE=AUTH_MODE==='in'?'up':'in'; renderAuth(); }
 async function doCloudAuth(){
   const e=(document.getElementById('authEmail').value||'').trim();
   const p=(document.getElementById('authPass').value||'').trim();
   if(!e||!p){ toast(t('auth_fill')); return; }
-  try{ if(AUTH_MODE==='in') await window.CJ_CLOUD.signIn(e,p); else await window.CJ_CLOUD.signUp(e,p); }
-  catch(err){ toast((err&&err.message)||'Auth error'); }
+  if(p.length<6){ toast(t('auth_pass_short')); return; }
+  if(AUTH_MODE==='up'){
+    if(!S.user){
+      if(!buildAuthUser()){ toast(t('auth_name_required')); return; }
+      const p2=(document.getElementById('authPass2')?.value||'');
+      if(p!==p2){ toast(t('auth_pass_mismatch')); return; }
+    }
+    save();
+  }
+  const surveyMsg=S.user&&S.user.surveyMsg;
+  try{
+    if(AUTH_MODE==='in') await window.CJ_CLOUD.signIn(e,p);
+    else await window.CJ_CLOUD.signUp(e,p);
+    if(surveyMsg) setTimeout(()=>toast(surveyMsg),400);
+  }catch(err){ toast((err&&err.message)||'Auth error'); }
 }
 function cloudLogout(){ if(window.CJ_CLOUD){ try{ window.CJ_CLOUD.signOut(); }catch(e){} } }
 
