@@ -1,5 +1,5 @@
 /* Champion's Journey - service worker (offline + installable) */
-const CACHE = 'cj-v30';
+const CACHE = 'cj-v31';
 const ASSETS = ['./', './index.html'];
 self.addEventListener('install', e => {
   self.skipWaiting();
