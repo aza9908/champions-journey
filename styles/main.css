@@ -253,6 +253,9 @@ a{color:var(--purple);text-decoration:none}
 .rnode svg{width:30px;height:30px}
 .rnode.done svg{color:#7a5a00}
 .rnode.done:active,.rnode.cur:active{transform:translateY(4px)}
+.rdel,.redit{position:absolute;top:-6px;z-index:2;width:24px;height:24px;border-radius:50%;border:none;color:#fff;font-size:15px;font-weight:800;line-height:1;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.15);padding:0}
+.rdel{right:calc(50% - 46px);background:var(--red,#e5484d)}
+.redit{left:calc(50% - 46px);background:var(--purple);font-size:12px}
 .rtitle{font-size:12px;font-weight:700;text-align:center;margin-top:8px;max-width:130px;color:var(--ink);line-height:1.25}
 .rtitle.lk{color:#b3b3c0}
 .rtitle.cur{color:var(--purple)}

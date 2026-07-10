@@ -58,7 +58,11 @@ export function initFirebase(onReady?: () => void): void {
         const s = await getDoc(doc(db, 'users', uid));
         return s.exists() ? (s.data().state as AppState) : null;
       },
-      save: (uid, state) => setDoc(doc(db, 'users', uid), { state, updated: Date.now() }),
+      // JSON round-trip strips undefined values, which Firestore rejects
+      save: (uid, state) => setDoc(doc(db, 'users', uid), {
+        state: JSON.parse(JSON.stringify(state)) as AppState,
+        updated: Date.now(),
+      }),
     };
     window.CJ_CLOUD = cloud;
   } catch (e) {

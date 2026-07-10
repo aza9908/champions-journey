@@ -101,7 +101,7 @@ const I18N = {
     crm:"CRM", crm_total:"Всего", crm_paid:"Оплачено", crm_due:"Долг",
     add_pupil:"Добавить платёж", paid:"Оплачено", due:"Не оплачено", mark_paid:"Отметить оплату", crm_collected:"Собрано", crm_thismonth:"В этом месяце", crm_paid_of:"оплатили", crm_parents:"Родители", crm_payments:"Платежи", crm_child:"Ребёнок", crm_awaiting:"Ожидает оплаты", crm_undo:"Отменить оплату", crm_parent_name:"Имя родителя", crm_child_name:"Имя ребёнка", to_promo:"занятий до повышения", pts_history:"История очков", character:"Персонаж", tab_profile:"Профиль", tab_posts:"Публикации", no_sub:"У вас нет абонемента", assessment:"Оценка", assess_empty:"Проходите занятия, чтобы увидеть оценку", assess_overall:"Готовность робота", assess_book:"Обновить оценку", asx_mech:"Механика и сборка", asx_prog:"Программирование", asx_prob:"Решение задач", asx_comp:"Готовность к соревнованиям", asx_team:"Командная работа", edit:"Изменить", delete:"Удалить", edit_payment:"Изменить платёж", save_changes:"Сохранить", my_robot:"Мой робот", city:"Робо-город Астана", no_posts:"Пока нет публикаций", del_confirm:"Удалить запись?", students:"Ученики", crm_attended:"Посещено", crm_missed:"Пропущено", crm_covered:"Пройдено", crm_att_rate:"Посещаемость", crm_report_since:"Отчёт с 28 июня", crm_journal:"Журнал учеников", school:"Школа", course:"Направление", survey_title:"Определим твой уровень", survey_sub:"3 коротких вопроса", survey_q1:"Собирал ли ты робота раньше?", survey_q2:"Программировал моторы и датчики?", survey_q3:"Участвовал в соревнованиях (FLL/FTC/WRO)?", sv_yes:"Да", sv_no:"Нет", your_level:"Твой уровень", lvl_beginner:"Новичок", lvl_advanced:"Продвинутый", lvl_res_beg:"Начни с трека «Основы» — построим фундамент!", lvl_res_adv:"Ты знаешь основы! Открыт олимпиадный трек 🏆", recommend:"Рекомендуем", open_track:"Открыть трек", olymp_intro:"Олимпиадные программы открыты. Выбери направление:", available:"Доступно", auth_signin:"Войти", auth_signup:"Регистрация", auth_email:"Эл. почта", auth_pass:"Пароль", auth_to_signup:"Нет аккаунта? Регистрация", auth_to_signin:"Уже есть аккаунт? Войти", auth_fill:"Введите почту и пароль", auth_save_title:"Сохрани результат", auth_save_hint:"Создай аккаунт, чтобы сохранить прогресс", auth_register_title:"Регистрация", auth_register_sub:"Создайте аккаунт и начните обучение", auth_pass_confirm:"Подтвердите пароль", auth_pass_mismatch:"Пароли не совпадают", auth_name_required:"Введите имя", auth_pass_short:"Пароль — минимум 6 символов",
     materials:"Материалы", add_material:"Загрузить материал", upload:"Загрузить файл", download:"Скачать",
-    achievements:"Достижения", locked:"Закрыто", track_locked:"Этот трек скоро откроется", track_locked_hint:"Доступно по подписке школы", upgrade:"Оформить подписку", unit_label:"РАЗДЕЛ", lesson_start:"СТАРТ", unit_locked:"Завершите предыдущий раздел", add_section:"Добавить раздел", add_lesson:"Добавить урок", lesson_link:"Ссылка на урок", lesson_duration:"Длительность (мин)", certificate:"Сертификат", cert_title:"Сертификат о прохождении", cert_unit_done:"Раздел пройден!", cert_for:"подтверждает, что", cert_completed:"успешно завершил(а) раздел", cert_download:"Скачать сертификат", cert_get:"Получить сертификат", cert_points:"баллов набрано", land_desc:"Наша платформа — это не просто LMS. Это скорее сочетание Coursera + Duolingo + Brilliant + Codecademy + Notion + AI-наставника, а не типичный онлайн-курс.", brand_tag:"FIRST · WRO · STEM Projects · Drones · AI · Robotics", land_cta:"Начать обучение", land_login:"У меня уже есть аккаунт", land_back:"Назад", land_program:"Программа обучения", land_th_sec:"№", land_th_name:"Раздел", land_th_lessons:"Уроков", land_get:"Что вы получите", land_pricing:"Тарифы", f_road:"Геймификация обучения в стиле Duolingo", f_pts:"+10 баллов за каждое выполненное задание", f_cert:"Сертификат за каждый пройденный раздел", f_lang:"3 языка: Русский, Қазақша, English", f_cal:"Календарь соревнований по робототехнике", f_crm:"CRM для учителей и руководителей", f_paths:"Структурированные траектории обучения", f_progress:"Отслеживание прогресса и дорожные карты", f_goals:"Обучение, ориентированное на цели", land_req:"Что требуется для обучения?", land_req_1:"Ноутбук или планшет", land_req_2:"Lego Spike Prime", land_req_3:"Интернет-соединение", land_final_t:"Готовы начать путь чемпиона?", land_final_s:"Доступ открывается сразу. Начните обучение.", land_footer:"Сделано в Казахстане 🇰🇿", land_more_tracks:"и ещё", open_lesson:"Открыть урок (Canva)", 
+    achievements:"Достижения", locked:"Закрыто", track_locked:"Этот трек скоро откроется", track_locked_hint:"Доступно по подписке школы", upgrade:"Оформить подписку", unit_label:"РАЗДЕЛ", lesson_start:"СТАРТ", unit_locked:"Завершите предыдущий раздел", add_section:"Добавить раздел", edit_section:"Изменить раздел", add_lesson:"Добавить урок", edit_lesson:"Изменить урок", delete_lesson:"Удалить урок", delete_lesson_confirm:"Удалить урок «{name}»?", lesson_link:"Ссылка на урок", lesson_duration:"Длительность (мин)", certificate:"Сертификат", cert_title:"Сертификат о прохождении", cert_unit_done:"Раздел пройден!", cert_for:"подтверждает, что", cert_completed:"успешно завершил(а) раздел", cert_download:"Скачать сертификат", cert_get:"Получить сертификат", cert_points:"баллов набрано", land_desc:"Наша платформа — это не просто LMS. Это скорее сочетание Coursera + Duolingo + Brilliant + Codecademy + Notion + AI-наставника, а не типичный онлайн-курс.", brand_tag:"FIRST · WRO · STEM Projects · Drones · AI · Robotics", land_cta:"Начать обучение", land_login:"У меня уже есть аккаунт", land_back:"Назад", land_program:"Программа обучения", land_th_sec:"№", land_th_name:"Раздел", land_th_lessons:"Уроков", land_get:"Что вы получите", land_pricing:"Тарифы", f_road:"Геймификация обучения в стиле Duolingo", f_pts:"+10 баллов за каждое выполненное задание", f_cert:"Сертификат за каждый пройденный раздел", f_lang:"3 языка: Русский, Қазақша, English", f_cal:"Календарь соревнований по робототехнике", f_crm:"CRM для учителей и руководителей", f_paths:"Структурированные траектории обучения", f_progress:"Отслеживание прогресса и дорожные карты", f_goals:"Обучение, ориентированное на цели", land_req:"Что требуется для обучения?", land_req_1:"Ноутбук или планшет", land_req_2:"Lego Spike Prime", land_req_3:"Интернет-соединение", land_final_t:"Готовы начать путь чемпиона?", land_final_s:"Доступ открывается сразу. Начните обучение.", land_footer:"Сделано в Казахстане 🇰🇿", land_more_tracks:"и ещё", open_lesson:"Открыть урок (Canva)", 
     subs:"Подписки", choose:"Выбрать план", current:"Текущий план", recommended:"Рекомендуем",
     settings:"Настройки", language:"Язык", theme:"Тема", theme_light:"Светлая", theme_dark:"Тёмная", logout:"Выйти", role:"Роль",
     role_teacher:"Учитель", role_admin:"Школа / Админ", role_parent:"Родитель", role_student:"Ученик",
@@ -136,7 +136,7 @@ const I18N = {
     crm:"CRM", crm_total:"Барлығы", crm_paid:"Төленді", crm_due:"Қарыз",
     add_pupil:"Төлем қосу", paid:"Төленді", due:"Төленбеген", mark_paid:"Төлемді белгілеу", crm_collected:"Жиналды", crm_thismonth:"Осы айда", crm_paid_of:"төледі", crm_parents:"Ата-аналар", crm_payments:"Төлемдер", crm_child:"Бала", crm_awaiting:"Төлем күтілуде", crm_undo:"Болдырмау", crm_parent_name:"Ата-ана аты", crm_child_name:"Бала аты", to_promo:"сабақ келесі деңгейге", pts_history:"Ұпай тарихы", character:"Кейіпкер", tab_profile:"Профиль", tab_posts:"Жарияланымдар", no_sub:"Сізде абонемент жоқ", assessment:"Бағалау", assess_empty:"Бағалауды көру үшін сабақтардан өтіңіз", assess_overall:"Робот дайындығы", assess_book:"Бағалауды жаңарту", asx_mech:"Механика және құрастыру", asx_prog:"Бағдарламалау", asx_prob:"Есеп шығару", asx_comp:"Жарысқа дайындық", asx_team:"Командалық жұмыс", edit:"Өзгерту", delete:"Жою", edit_payment:"Төлемді өзгерту", save_changes:"Сақтау", my_robot:"Менің роботым", city:"Робо-қала Астана", no_posts:"Әзірге жарияланым жоқ", del_confirm:"Жазбаны жою?", students:"Оқушылар", crm_attended:"Қатысты", crm_missed:"Жіберді", crm_covered:"Өтілді", crm_att_rate:"Қатысу", crm_report_since:"Есеп 28 маусымнан", crm_journal:"Оқушылар журналы", school:"Мектеп", course:"Бағыт", survey_title:"Деңгейіңді анықтайық", survey_sub:"3 қысқа сұрақ", survey_q1:"Бұрын робот құрастырдың ба?", survey_q2:"Моторлар мен сенсорларды бағдарламаладың ба?", survey_q3:"Жарыстарға қатыстың ба (FLL/FTC/WRO)?", sv_yes:"Иә", sv_no:"Жоқ", your_level:"Сенің деңгейің", lvl_beginner:"Жаңадан", lvl_advanced:"Озық", lvl_res_beg:"«Негіздер» трегінен баста — іргетас қалаймыз!", lvl_res_adv:"Негіздерді білесің! Олимпиадалық трек ашылды 🏆", recommend:"Ұсынамыз", open_track:"Тректі ашу", olymp_intro:"Олимпиадалық бағдарламалар ашық. Бағытты таңда:", available:"Қолжетімді", auth_signin:"Кіру", auth_signup:"Тіркелу", auth_email:"Эл. пошта", auth_pass:"Құпиясөз", auth_to_signup:"Аккаунт жоқ па? Тіркелу", auth_to_signin:"Аккаунт бар ма? Кіру", auth_fill:"Пошта мен құпиясөзді енгізіңіз", auth_save_title:"Нәтижені сақта", auth_save_hint:"Прогресті сақтау үшін аккаунт жаса", auth_register_title:"Тіркелу", auth_register_sub:"Аккаунт құрып, оқуды бастаңыз", auth_pass_confirm:"Құпия сөзді растаңыз", auth_pass_mismatch:"Құпия сөздер сәйкес емес", auth_name_required:"Атыңызды енгізіңіз", auth_pass_short:"Құпия сөз кемінде 6 таңба",
     materials:"Материалдар", add_material:"Материал жүктеу", upload:"Файл жүктеу", download:"Жүктеп алу",
-    achievements:"Жетістіктер", locked:"Жабық", track_locked:"Бұл трек жақында ашылады", track_locked_hint:"Мектеп жазылымымен қолжетімді", upgrade:"Жазылым рәсімдеу", unit_label:"БӨЛІМ", lesson_start:"БАСТАУ", unit_locked:"Алдыңғы бөлімді аяқтаңыз", add_section:"Бөлім қосу", add_lesson:"Сабақ қосу", lesson_link:"Сабақ сілтемесі", lesson_duration:"Ұзақтығы (мин)", certificate:"Сертификат", cert_title:"Аяқтағаны туралы сертификат", cert_unit_done:"Бөлім аяқталды!", cert_for:"растайды:", cert_completed:"бөлімді сәтті аяқтады", cert_download:"Сертификатты жүктеу", cert_get:"Сертификат алу", cert_points:"ұпай жиналды", land_desc:"Біздің платформа — жай LMS емес. Бұл Coursera + Duolingo + Brilliant + Codecademy + Notion + AI-теңгеөздің үйлесіміне жақын, әдеттегі онлайн-курстан емес.", brand_tag:"FIRST · WRO · STEM Projects · Drones · AI · Robotics", land_cta:"Оқуды бастау", land_login:"Менде аккаунт бар", land_back:"Артқа", land_program:"Оқу бағдарламасы", land_th_sec:"№", land_th_name:"Бөлім", land_th_lessons:"Сабақ", land_get:"Сіз не аласыз", land_pricing:"Тарифтер", f_road:"Duolingo стиліндегі оқыту геймификациясы", f_pts:"Әр орындалған тапсырмаға +10 ұпай", f_cert:"Әр аяқталған бөлімге сертификат", f_lang:"3 тіл: Русский, Қазақша, English", f_cal:"Робототехника бойынша жарыстар күнтізбесі", f_crm:"Мұғалімдер мен басшыларға арналған CRM", f_paths:"Құрылымдалған оқу траекториялары", f_progress:"Прогресс бақылауы және жол карталары", f_goals:"Мақсатқа бағытталған оқу", land_req:"Оқу үшін не қажет?", land_req_1:"Ноутбук немесе планшет", land_req_2:"Lego Spike Prime", land_req_3:"Интернет байланысы", land_final_t:"Чемпион жолын бастауға дайынсыз ба?", land_final_s:"Қолжетімділік бірден ашылады. Оқуды бастаңыз.", land_footer:"Қазақстанда жасалған 🇰🇿", land_more_tracks:"тағы", open_lesson:"Сабақты ашу (Canva)", 
+    achievements:"Жетістіктер", locked:"Жабық", track_locked:"Бұл трек жақында ашылады", track_locked_hint:"Мектеп жазылымымен қолжетімді", upgrade:"Жазылым рәсімдеу", unit_label:"БӨЛІМ", lesson_start:"БАСТАУ", unit_locked:"Алдыңғы бөлімді аяқтаңыз", add_section:"Бөлім қосу", edit_section:"Бөлімді өзгерту", add_lesson:"Сабақ қосу", edit_lesson:"Сабақты өзгерту", delete_lesson:"Сабақты жою", delete_lesson_confirm:"«{name}» сабағын жою керек пе?", lesson_link:"Сабақ сілтемесі", lesson_duration:"Ұзақтығы (мин)", certificate:"Сертификат", cert_title:"Аяқтағаны туралы сертификат", cert_unit_done:"Бөлім аяқталды!", cert_for:"растайды:", cert_completed:"бөлімді сәтті аяқтады", cert_download:"Сертификатты жүктеу", cert_get:"Сертификат алу", cert_points:"ұпай жиналды", land_desc:"Біздің платформа — жай LMS емес. Бұл Coursera + Duolingo + Brilliant + Codecademy + Notion + AI-теңгеөздің үйлесіміне жақын, әдеттегі онлайн-курстан емес.", brand_tag:"FIRST · WRO · STEM Projects · Drones · AI · Robotics", land_cta:"Оқуды бастау", land_login:"Менде аккаунт бар", land_back:"Артқа", land_program:"Оқу бағдарламасы", land_th_sec:"№", land_th_name:"Бөлім", land_th_lessons:"Сабақ", land_get:"Сіз не аласыз", land_pricing:"Тарифтер", f_road:"Duolingo стиліндегі оқыту геймификациясы", f_pts:"Әр орындалған тапсырмаға +10 ұпай", f_cert:"Әр аяқталған бөлімге сертификат", f_lang:"3 тіл: Русский, Қазақша, English", f_cal:"Робототехника бойынша жарыстар күнтізбесі", f_crm:"Мұғалімдер мен басшыларға арналған CRM", f_paths:"Құрылымдалған оқу траекториялары", f_progress:"Прогресс бақылауы және жол карталары", f_goals:"Мақсатқа бағытталған оқу", land_req:"Оқу үшін не қажет?", land_req_1:"Ноутбук немесе планшет", land_req_2:"Lego Spike Prime", land_req_3:"Интернет байланысы", land_final_t:"Чемпион жолын бастауға дайынсыз ба?", land_final_s:"Қолжетімділік бірден ашылады. Оқуды бастаңыз.", land_footer:"Қазақстанда жасалған 🇰🇿", land_more_tracks:"тағы", open_lesson:"Сабақты ашу (Canva)", 
     subs:"Жазылымдар", choose:"Жоспарды таңдау", current:"Ағымдағы жоспар", recommended:"Ұсынылады",
     settings:"Баптаулар", language:"Тіл", theme:"Тақырып", theme_light:"Жарық", theme_dark:"Қараңғы", logout:"Шығу", role:"Рөл",
     role_teacher:"Мұғалім", role_admin:"Мектеп / Әкімші", role_parent:"Ата-ана", role_student:"Оқушы",
@@ -171,7 +171,7 @@ const I18N = {
     crm:"CRM", crm_total:"Total", crm_paid:"Paid", crm_due:"Due",
     add_pupil:"Add payment", paid:"Paid", due:"Unpaid", mark_paid:"Mark paid", crm_collected:"Collected", crm_thismonth:"This month", crm_paid_of:"have paid", crm_parents:"Parents", crm_payments:"Payments", crm_child:"Child", crm_awaiting:"Awaiting payment", crm_undo:"Mark unpaid", crm_parent_name:"Parent name", crm_child_name:"Child name", to_promo:"lessons to level up", pts_history:"Points history", character:"Character", tab_profile:"Profile", tab_posts:"Posts", no_sub:"No subscription yet", assessment:"Assessment", assess_empty:"Complete lessons to see your assessment", assess_overall:"Robot readiness", assess_book:"Refresh assessment", asx_mech:"Mechanics & building", asx_prog:"Programming", asx_prob:"Problem solving", asx_comp:"Competition readiness", asx_team:"Teamwork", edit:"Edit", delete:"Delete", edit_payment:"Edit payment", save_changes:"Save changes", my_robot:"My robot", city:"Robo-City Astana", no_posts:"No posts yet", del_confirm:"Delete this record?", students:"Students", crm_attended:"Attended", crm_missed:"Missed", crm_covered:"Covered", crm_att_rate:"Attendance", crm_report_since:"Report since Jun 28", crm_journal:"Student journal", school:"School", course:"Track", survey_title:"Let&apos;s find your level", survey_sub:"3 quick questions", survey_q1:"Have you built a robot before?", survey_q2:"Programmed motors and sensors?", survey_q3:"Competed (FLL/FTC/WRO)?", sv_yes:"Yes", sv_no:"No", your_level:"Your level", lvl_beginner:"Beginner", lvl_advanced:"Advanced", lvl_res_beg:"Start with Fundamentals — let&apos;s build the base!", lvl_res_adv:"You know the basics! Olympiad track unlocked 🏆", recommend:"Recommended", open_track:"Open track", olymp_intro:"Olympiad programs unlocked. Pick a track:", available:"Available", auth_signin:"Sign in", auth_signup:"Sign up", auth_email:"Email", auth_pass:"Password", auth_to_signup:"No account? Sign up", auth_to_signin:"Have an account? Sign in", auth_fill:"Enter email and password", auth_save_title:"Save your result", auth_save_hint:"Create an account to save your progress", auth_register_title:"Sign up", auth_register_sub:"Create an account and start learning", auth_pass_confirm:"Confirm password", auth_pass_mismatch:"Passwords do not match", auth_name_required:"Enter your name", auth_pass_short:"Password must be at least 6 characters",
     materials:"Materials", add_material:"Upload material", upload:"Upload file", download:"Download",
-    achievements:"Achievements", locked:"Locked", track_locked:"This track is coming soon", track_locked_hint:"Available with a school subscription", upgrade:"Get subscription", unit_label:"UNIT", lesson_start:"START", unit_locked:"Finish the previous unit first", add_section:"Add section", add_lesson:"Add lesson", lesson_link:"Lesson link", lesson_duration:"Duration (min)", certificate:"Certificate", cert_title:"Certificate of Completion", cert_unit_done:"Unit complete!", cert_for:"this certifies that", cert_completed:"has successfully completed the unit", cert_download:"Download certificate", cert_get:"Get certificate", cert_points:"points earned", land_desc:"Our platform is not just an LMS. It's closer to a combination of Coursera + Duolingo + Brilliant + Codecademy + Notion + an AI mentor, rather than a typical online course.", brand_tag:"FIRST · WRO · STEM Projects · Drones · AI · Robotics", land_cta:"Start learning", land_login:"I already have an account", land_back:"Back", land_program:"Course program", land_th_sec:"#", land_th_name:"Section", land_th_lessons:"Lessons", land_get:"What you get", land_pricing:"Pricing", f_road:"Duolingo-style learning gamification", f_pts:"+10 points for every completed task", f_cert:"A certificate for each completed unit", f_lang:"3 languages: Russian, Kazakh, English", f_cal:"Calendar of competitions in robotics", f_crm:"CRM for teachers and leaders", f_paths:"Structured learning paths", f_progress:"Progress tracking and roadmaps", f_goals:"Goal-oriented learning", land_req:"What do you need to get started?", land_req_1:"Laptop or tablet", land_req_2:"Lego Spike Prime", land_req_3:"Internet connection", land_final_t:"Ready to start the champion\u2019s journey?", land_final_s:"Access opens instantly. Start learning.", land_footer:"Made in Kazakhstan 🇰🇿", land_more_tracks:"and more", open_lesson:"Open lesson (Canva)", 
+    achievements:"Achievements", locked:"Locked", track_locked:"This track is coming soon", track_locked_hint:"Available with a school subscription", upgrade:"Get subscription", unit_label:"UNIT", lesson_start:"START", unit_locked:"Finish the previous unit first", add_section:"Add section", edit_section:"Edit section", add_lesson:"Add lesson", edit_lesson:"Edit lesson", delete_lesson:"Delete lesson", delete_lesson_confirm:"Delete lesson \u201c{name}\u201d?", lesson_link:"Lesson link", lesson_duration:"Duration (min)", certificate:"Certificate", cert_title:"Certificate of Completion", cert_unit_done:"Unit complete!", cert_for:"this certifies that", cert_completed:"has successfully completed the unit", cert_download:"Download certificate", cert_get:"Get certificate", cert_points:"points earned", land_desc:"Our platform is not just an LMS. It's closer to a combination of Coursera + Duolingo + Brilliant + Codecademy + Notion + an AI mentor, rather than a typical online course.", brand_tag:"FIRST · WRO · STEM Projects · Drones · AI · Robotics", land_cta:"Start learning", land_login:"I already have an account", land_back:"Back", land_program:"Course program", land_th_sec:"#", land_th_name:"Section", land_th_lessons:"Lessons", land_get:"What you get", land_pricing:"Pricing", f_road:"Duolingo-style learning gamification", f_pts:"+10 points for every completed task", f_cert:"A certificate for each completed unit", f_lang:"3 languages: Russian, Kazakh, English", f_cal:"Calendar of competitions in robotics", f_crm:"CRM for teachers and leaders", f_paths:"Structured learning paths", f_progress:"Progress tracking and roadmaps", f_goals:"Goal-oriented learning", land_req:"What do you need to get started?", land_req_1:"Laptop or tablet", land_req_2:"Lego Spike Prime", land_req_3:"Internet connection", land_final_t:"Ready to start the champion\u2019s journey?", land_final_s:"Access opens instantly. Start learning.", land_footer:"Made in Kazakhstan 🇰🇿", land_more_tracks:"and more", open_lesson:"Open lesson (Canva)", 
     subs:"Subscriptions", choose:"Choose plan", current:"Current plan", recommended:"Recommended",
     settings:"Settings", language:"Language", theme:"Theme", theme_light:"Light", theme_dark:"Dark", logout:"Log out", role:"Role",
     role_teacher:"Teacher", role_admin:"School / Admin", role_parent:"Parent", role_student:"Student",
@@ -743,7 +743,7 @@ function viewJourney(){
     const locked=!unitUnlocked;
     unitsHTML+=`<div class="unit-banner ${locked?'lk':''}" style="${locked?'':`background:linear-gradient(135deg,${ch.tint||'var(--purple)'},var(--purple-l))`}">
       <div><div class="lbl">${t('unit_label')} ${ci+1}</div><div class="ttl">${L(ch.title)}</div></div>
-      <div class="ub-right">${locked?'🔒':cDone+'/'+ch.lessons.length}${isStaff()&&!track.locked?`<button type="button" class="ub-add-lesson" onclick="event.stopPropagation();openAddJourneyLesson('${track.id}','${ch.id}')" title="${t('add_lesson')}">+</button>`:''}</div>
+      <div class="ub-right">${locked?'🔒':cDone+'/'+ch.lessons.length}${isStaff()&&!track.locked?`<button type="button" class="ub-add-lesson" onclick="event.stopPropagation();openEditJourneyChapter('${track.id}','${ch.id}')" title="${t('edit_section')}">✎</button><button type="button" class="ub-add-lesson" onclick="event.stopPropagation();openAddJourneyLesson('${track.id}','${ch.id}')" title="${t('add_lesson')}">+</button>`:''}</div>
     </div>`;
     if(locked){ unitsHTML+=`<div class="unit-locked">${t('unit_locked')}</div>`; }
     unitsHTML+=`<div class="road">`;
@@ -755,8 +755,9 @@ function viewJourney(){
       else if(l.done){ cls='done'; inner=SVG.check; clickable=true; }
       else if(prevDone){ cls='cur'; inner='★'; clickable=true; bub=`<div class="startbub">${t('lesson_start')}</div>`; }
       else { cls='lk'; inner='🔒'; }
+      const staffBtns=isStaff()&&!track.locked?`<button type="button" class="redit" onclick="event.stopPropagation();openEditJourneyLesson('${track.id}','${ch.id}','${l.id}')" title="${t('edit_lesson')}">✎</button><button type="button" class="rdel" onclick="event.stopPropagation();deleteJourneyLesson('${track.id}','${ch.id}','${l.id}')" title="${t('delete_lesson')}">×</button>`:'';
       unitsHTML+=`<div class="rwrap" style="transform:translateX(${off}px)">
-        ${bub}
+        ${bub}${staffBtns}
         <button class="rnode ${cls}" ${clickable?`onclick="openLessonSheet('${track.id}','${ch.id}','${l.id}')"`:''}>${inner}</button>
         <div class="rtitle ${cls}">${L(l.title)}${l.min?`<div style="font-size:11px;color:var(--muted);font-weight:600;margin-top:2px">${fmtDur(l.min)}</div>`:''}</div>
       </div>`;
@@ -837,6 +838,34 @@ function showCertificate(trackId,chId,celebrate){
 function addPoints(n){ S.points+=n; }
 function openLessonSheet(trackId,chId,lId){ LESSON_REF={t:trackId,c:chId,l:lId}; openSheet('lessonview'); }
 function openAddJourneyLesson(trackId,chId){ JOURNEY_REF={t:trackId,c:chId}; openSheet('jlesson'); }
+function openEditJourneyChapter(trackId,chId){ JOURNEY_REF={t:trackId,c:chId}; openSheet('jchapter_edit'); }
+function openEditJourneyLesson(trackId,chId,lId){ JOURNEY_REF={t:trackId,c:chId,l:lId}; openSheet('jlesson_edit'); }
+function journeyRefLesson(){
+  const ref=JOURNEY_REF||{};
+  const tr=S.tracks.find(x=>x.id===ref.t);
+  const ch=tr&&tr.chapters&&tr.chapters.find(c=>c.id===ref.c);
+  return ch&&ch.lessons.find(x=>x.id===ref.l);
+}
+function saveJourneyLessonEdit(){
+  const title=val('f_jl_title').trim();
+  if(!title){ toast(t('title')); return; }
+  const l=journeyRefLesson();
+  if(!l){ closeSheet(); return; }
+  l.title=i18nText(title);
+  l.link=val('f_jl_link').trim();
+  l.min=+(val('f_jl_min')||30)||30;
+  save(); closeSheet(); render(); toast('✓ '+t('save_changes'));
+}
+function saveJourneyChapterEdit(){
+  const title=val('f_jch_title').trim();
+  if(!title){ toast(t('title')); return; }
+  const ref=JOURNEY_REF||{};
+  const tr=S.tracks.find(x=>x.id===ref.t);
+  const ch=tr&&tr.chapters&&tr.chapters.find(c=>c.id===ref.c);
+  if(!ch){ closeSheet(); return; }
+  ch.title=i18nText(title);
+  save(); closeSheet(); render(); toast('✓ '+t('save_changes'));
+}
 function saveJourneyChapter(){
   const title=val('f_jch_title').trim();
   if(!title){ toast(t('title')); return; }
@@ -861,6 +890,15 @@ function saveJourneyLesson(){
     done:false,
   });
   save(); closeSheet(); render(); toast('✓ '+t('save'));
+}
+function deleteJourneyLesson(trackId,chId,lId){
+  const tr=S.tracks.find(x=>x.id===trackId);
+  const ch=tr&&tr.chapters&&tr.chapters.find(c=>c.id===chId);
+  const l=ch&&ch.lessons.find(x=>x.id===lId);
+  if(!l) return;
+  if(!confirm(t('delete_lesson_confirm').replace('{name}',L(l.title)))) return;
+  ch.lessons=ch.lessons.filter(x=>x.id!==lId);
+  save(); render(); toast('✓ '+t('delete'));
 }
 function completeFromSheet(){ const r=LESSON_REF; closeSheet(); if(r) completeLesson(r.t,r.c,r.l); }
 function markAttendance(){ closeSheet(); toast('✅ '+t('qr_done')+' · 28.06'); }
@@ -1210,12 +1248,30 @@ function openSheet(kind){
     <h3>${t('add_section')}</h3>
     <div class="field"><label>${t('title')}</label><input id="f_jch_title" placeholder="${t('unit_label')} 5"></div>
     ${sheetBtns("saveJourneyChapter()")}`;
+  else if(kind==='jchapter_edit'){
+    const ref=JOURNEY_REF||{};
+    const tr=S.tracks.find(x=>x.id===ref.t);
+    const ch=tr&&tr.chapters&&tr.chapters.find(c=>c.id===ref.c);
+    html=`
+    <h3>${t('edit_section')}</h3>
+    <div class="field"><label>${t('title')}</label><input id="f_jch_title" value="${esc(ch?L(ch.title):'')}"></div>
+    ${sheetBtns("saveJourneyChapterEdit()")}`;
+  }
   else if(kind==='jlesson') html=`
     <h3>${t('add_lesson')}</h3>
     <div class="field"><label>${t('title')}</label><input id="f_jl_title" placeholder="${t('add_lesson')}"></div>
     <div class="field"><label>${t('lesson_link')}</label><input id="f_jl_link" type="url" placeholder="https://"></div>
     <div class="field"><label>${t('lesson_duration')}</label><input id="f_jl_min" type="number" value="30" min="5" step="5"></div>
     ${sheetBtns("saveJourneyLesson()")}`;
+  else if(kind==='jlesson_edit'){
+    const l=journeyRefLesson();
+    html=`
+    <h3>${t('edit_lesson')}</h3>
+    <div class="field"><label>${t('title')}</label><input id="f_jl_title" value="${esc(l?L(l.title):'')}"></div>
+    <div class="field"><label>${t('lesson_link')}</label><input id="f_jl_link" type="url" placeholder="https://" value="${esc(l&&l.link||'')}"></div>
+    <div class="field"><label>${t('lesson_duration')}</label><input id="f_jl_min" type="number" value="${l&&l.min||30}" min="5" step="5"></div>
+    ${sheetBtns("saveJourneyLessonEdit()")}`;
+  }
   else if(kind==='lessonview'){
     const tr=S.tracks.find(x=>x.id===LESSON_REF.t)||{chapters:[]};
     const ch=(tr.chapters||[]).find(c=>c.id===LESSON_REF.c)||{lessons:[]};
@@ -1432,10 +1488,11 @@ async function doCloudAuth(){
     if(AUTH_MODE==='in') cred=await window.CJ_CLOUD.signIn(e,p);
     else cred=await window.CJ_CLOUD.signUp(e,p);
     const uid=cred.user.uid;
+    CJ_UID=uid;
     window.CJ_UID=uid;
     let remote=null;
     try{ remote=await window.CJ_CLOUD.load(uid); }catch(syncErr){}
-    if(remote&&remote.user) S=remote;
+    if(remote&&remote.user){ const localCrm=S&&S.crm; S=remote; if(!S.crm&&localCrm) S.crm=localCrm; }
     else if(AUTH_MODE==='up'&&S.user) await window.CJ_CLOUD.save(uid,S);
     else if(!S.user) S.user={ name:e.split('@')[0], role:LOGIN_ROLE||'student' };
     LANG=S.lang||'ru';
@@ -1451,16 +1508,27 @@ function cloudLogout(){ if(window.CJ_CLOUD){ try{ window.CJ_CLOUD.signOut(); }ca
 async function syncCloudUser(uid){
   const cloud=window.CJ_CLOUD;
   if(!cloud||!uid) return false;
+  CJ_UID=uid;
   window.CJ_UID=uid;
   let remote=null;
   try{ remote=await cloud.load(uid); }catch(e){}
   if(remote&&remote.user){
+    // Don't lose locally entered CRM data if the cloud copy predates the CRM module
+    const localCrm=S&&S.crm;
     S=remote;
+    if(!S.crm&&localCrm) S.crm=localCrm;
     LANG=S.lang||'ru';
     save();
     return true;
   }
   return false;
+}
+
+function flushCloudSave(){
+  if(!window.CJ_CLOUD||!CJ_UID||!CJ_SAVE_T) return;
+  clearTimeout(CJ_SAVE_T);
+  CJ_SAVE_T=null;
+  try{ window.CJ_CLOUD.save(CJ_UID,S); }catch(e){}
 }
 
 function finishMountApp(opts){
@@ -1514,15 +1582,23 @@ export interface MountOptions {
 export function mountAppPage(opts: MountOptions): void {
   load();
   loadTheme();
+  // Flush the debounced Firestore save before the page unloads (app navigates via full page loads)
+  window.addEventListener('pagehide', flushCloudSave);
   initFirebase(() => {
     const cloud = getCloud();
-    if (cloud && !S.user) {
+    if (!cloud) { finishMountApp(opts); return; }
+    if (!S.user) {
       cloud.onAuth(async (user) => {
         if (user) await syncCloudUser(user.uid);
         finishMountApp(opts);
       });
     } else {
       finishMountApp(opts);
+      // Rebind the Firebase session so every save() (incl. CRM edits) syncs to Firestore
+      cloud.onAuth((user) => {
+        if (user) { CJ_UID = user.uid; window.CJ_UID = user.uid; save(); }
+        else { CJ_UID = null; window.CJ_UID = null; }
+      });
     }
   });
 }
@@ -1605,6 +1681,8 @@ function exposeGlobals(): void {
     setPTab, setRole, setTheme, toggleTheme, logout, save, savePupil, saveEditPay,
     deletePay, editPay, saveMaterial, saveLesson, saveComp, sendCoach,
     openAddJourneyLesson, saveJourneyChapter, saveJourneyLesson,
+    openEditJourneyChapter, saveJourneyChapterEdit, deleteJourneyLesson,
+    openEditJourneyLesson, saveJourneyLessonEdit,
     val, addPoints, t, L, robotAvatar,
   };
   for (const [k, v] of Object.entries(fns)) {

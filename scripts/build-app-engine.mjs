@@ -132,10 +132,11 @@ let code = raw
     if(AUTH_MODE==='in') cred=await window.CJ_CLOUD.signIn(e,p);
     else cred=await window.CJ_CLOUD.signUp(e,p);
     const uid=cred.user.uid;
+    CJ_UID=uid;
     window.CJ_UID=uid;
     let remote=null;
     try{ remote=await window.CJ_CLOUD.load(uid); }catch(syncErr){}
-    if(remote&&remote.user) S=remote;
+    if(remote&&remote.user){ const localCrm=S&&S.crm; S=remote; if(!S.crm&&localCrm) S.crm=localCrm; }
     else if(AUTH_MODE==='up'&&S.user) await window.CJ_CLOUD.save(uid,S);
     else if(!S.user) S.user={ name:e.split('@')[0], role:LOGIN_ROLE||'student' };
     LANG=S.lang||'ru';
@@ -190,16 +191,27 @@ const footer = `
 async function syncCloudUser(uid){
   const cloud=window.CJ_CLOUD;
   if(!cloud||!uid) return false;
+  CJ_UID=uid;
   window.CJ_UID=uid;
   let remote=null;
   try{ remote=await cloud.load(uid); }catch(e){}
   if(remote&&remote.user){
+    // Don't lose locally entered CRM data if the cloud copy predates the CRM module
+    const localCrm=S&&S.crm;
     S=remote;
+    if(!S.crm&&localCrm) S.crm=localCrm;
     LANG=S.lang||'ru';
     save();
     return true;
   }
   return false;
+}
+
+function flushCloudSave(){
+  if(!window.CJ_CLOUD||!CJ_UID||!CJ_SAVE_T) return;
+  clearTimeout(CJ_SAVE_T);
+  CJ_SAVE_T=null;
+  try{ window.CJ_CLOUD.save(CJ_UID,S); }catch(e){}
 }
 
 function finishMountApp(opts){
@@ -253,15 +265,23 @@ export interface MountOptions {
 export function mountAppPage(opts: MountOptions): void {
   load();
   loadTheme();
+  // Flush the debounced Firestore save before the page unloads (app navigates via full page loads)
+  window.addEventListener('pagehide', flushCloudSave);
   initFirebase(() => {
     const cloud = getCloud();
-    if (cloud && !S.user) {
+    if (!cloud) { finishMountApp(opts); return; }
+    if (!S.user) {
       cloud.onAuth(async (user) => {
         if (user) await syncCloudUser(user.uid);
         finishMountApp(opts);
       });
     } else {
       finishMountApp(opts);
+      // Rebind the Firebase session so every save() (incl. CRM edits) syncs to Firestore
+      cloud.onAuth((user) => {
+        if (user) { CJ_UID = user.uid; window.CJ_UID = user.uid; save(); }
+        else { CJ_UID = null; window.CJ_UID = null; }
+      });
     }
   });
 }
@@ -344,6 +364,8 @@ function exposeGlobals(): void {
     setPTab, setRole, setTheme, toggleTheme, logout, save, savePupil, saveEditPay,
     deletePay, editPay, saveMaterial, saveLesson, saveComp, sendCoach,
     openAddJourneyLesson, saveJourneyChapter, saveJourneyLesson,
+    openEditJourneyChapter, saveJourneyChapterEdit, deleteJourneyLesson,
+    openEditJourneyLesson, saveJourneyLessonEdit,
     val, addPoints, t, L, robotAvatar,
   };
   for (const [k, v] of Object.entries(fns)) {
